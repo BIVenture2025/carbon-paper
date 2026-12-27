@@ -1,0 +1,51 @@
+/// The six products.
+table Product
+	lineageTag: 05f72b5d-f8ca-598f-845d-2db3624cdf6b
+
+	column Product
+		dataType: string
+		lineageTag: 157bd451-df0f-5afd-95f3-78cdd011afb7
+		summarizeBy: none
+		sourceColumn: Product
+		sortByColumn: 'Product Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 08efbac3-02ee-541d-af41-e7a114d8bcde
+		summarizeBy: none
+		sourceColumn: Product Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'One Of It'
+		dataType: string
+		isHidden
+		lineageTag: 80df6216-39ad-524c-98de-75dd07f905ea
+		summarizeBy: none
+		sourceColumn: One Of It
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customs Code'
+		dataType: string
+		lineageTag: 433b74ea-54db-583c-aca6-058f96d52d53
+		summarizeBy: none
+		sourceColumn: Customs Code
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Product = m
+		mode: import
+		source =
+				let
+				    Rows = {{"Hex bolts",1,"hex bolts","7318 15 82"},{"Nuts",2,"nuts","7318 16 92"},{"Washers",3,"washers","7318 22 00"},{"Steel brackets",4,"steel brackets","7326 90 98"},{"Steel frames",5,"steel frames","7308 90 98"},{"Aluminium profiles",6,"aluminium profiles","7604 29 90"}},
+				    Result = #table(type table [Product = text, #"Product Order" = Int64.Type, #"One Of It" = text, #"Customs Code" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

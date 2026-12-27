@@ -1,0 +1,168 @@
+{
+ "properties": {
+  "connectionReferences": {
+   "shared_sharepointonline": {
+    "runtimeSource": "embedded",
+    "connection": {
+     "connectionReferenceLogicalName": "ffl_sharepointonline"
+    },
+    "api": {
+     "name": "shared_sharepointonline"
+    }
+   },
+   "shared_approvals": {
+    "runtimeSource": "embedded",
+    "connection": {
+     "connectionReferenceLogicalName": "ffl_approvals"
+    },
+    "api": {
+     "name": "shared_approvals"
+    }
+   }
+  },
+  "definition": {
+   "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+   "contentVersion": "1.0.0.0",
+   "parameters": {
+    "$connections": {
+     "defaultValue": {},
+     "type": "Object"
+    },
+    "$authentication": {
+     "defaultValue": {},
+     "type": "SecureObject"
+    },
+    "CP Site URL (ffl_CPSiteUrl)": {
+     "defaultValue": "",
+     "type": "String",
+     "metadata": {
+      "schemaName": "ffl_CPSiteUrl"
+     }
+    },
+    "CP Person who checks (ffl_CPChecker)": {
+     "defaultValue": "",
+     "type": "String",
+     "metadata": {
+      "schemaName": "ffl_CPChecker"
+     }
+    }
+   },
+   "triggers": {
+    "A_letter_waits": {
+     "type": "OpenApiConnection",
+     "recurrence": {
+      "interval": 1,
+      "frequency": "Minute"
+     },
+     "splitOn": "@triggerOutputs()?['body/value']",
+     "inputs": {
+      "host": {
+       "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+       "connectionName": "shared_sharepointonline",
+       "operationId": "GetOnUpdatedItems"
+      },
+      "parameters": {
+       "dataset": "@parameters('CP Site URL (ffl_CPSiteUrl)')",
+       "table": "Carbon Papers"
+      },
+      "authentication": "@parameters('$authentication')"
+     },
+     "conditions": [
+      {
+       "expression": "@equals(triggerBody()?['PaperStatus'],'WAITING')"
+      }
+     ]
+    }
+   },
+   "actions": {
+    "Being_checked": {
+     "runAfter": {},
+     "type": "OpenApiConnection",
+     "inputs": {
+      "host": {
+       "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+       "connectionName": "shared_sharepointonline",
+       "operationId": "HttpRequest"
+      },
+      "parameters": {
+       "dataset": "@parameters('CP Site URL (ffl_CPSiteUrl)')",
+       "parameters/method": "POST",
+       "parameters/uri": "_api/web/lists/getbytitle('Carbon Papers')/items(@{triggerBody()?['ID']})",
+       "parameters/headers": {
+        "Accept": "application/json;odata=nometadata",
+        "Content-Type": "application/json;odata=nometadata",
+        "X-HTTP-Method": "MERGE",
+        "IF-MATCH": "*"
+       },
+       "parameters/body": {
+        "PaperStatus": "CHECKING"
+       }
+      },
+      "authentication": "@parameters('$authentication')"
+     }
+    },
+    "Ask_a_person": {
+     "runAfter": {
+      "Being_checked": [
+       "Succeeded"
+      ]
+     },
+     "type": "OpenApiConnectionWebhook",
+     "inputs": {
+      "host": {
+       "apiId": "/providers/Microsoft.PowerApps/apis/shared_approvals",
+       "connectionName": "shared_approvals",
+       "operationId": "StartAndWaitForAnApproval"
+      },
+      "parameters": {
+       "approvalType": "CustomResponse",
+       "WebhookApprovalCreationInput/responseOptions": [
+        "Accept the letter",
+        "Send it back"
+       ],
+       "WebhookApprovalCreationInput/title": "Carbon letter from @{triggerBody()?['Mill']}: @{toLower(triggerBody()?['Material'])}",
+       "WebhookApprovalCreationInput/assignedTo": "@parameters('CP Person who checks (ffl_CPChecker)')",
+       "WebhookApprovalCreationInput/details": "**@{triggerBody()?['Mill']}** says its @{toLower(triggerBody()?['Material'])} carries **@{triggerBody()?['MillNumber']}** tonnes of CO2 per tonne.\n\nChecked by: **@{coalesce(triggerBody()?['Verifier'],'nobody named')}**\n\nYear on the letter: **@{formatNumber(coalesce(triggerBody()?['LetterYear'],0),'0')}**, @{if(equals(formatNumber(coalesce(triggerBody()?['LetterYear'],0),'0'),'2026'),'the same year as the goods','NOT the year of the goods, which is 2026')}\n\nLetter in the list: **@{if(equals(triggerBody()?['{HasAttachments}'],true),'yes','NO, nothing is attached')}**\n\nHow it is made: @{toLower(triggerBody()?['HowMade'])}. The mill told us to expect about @{triggerBody()?['ExpectedNumber']}.\n\nRead the letter before you answer. Only an accepted letter changes the cost.\n\nMade-up factory, sample data."
+      },
+      "authentication": "@parameters('$authentication')"
+     }
+    },
+    "Write_the_answer": {
+     "runAfter": {
+      "Ask_a_person": [
+       "Succeeded"
+      ]
+     },
+     "type": "OpenApiConnection",
+     "inputs": {
+      "host": {
+       "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+       "connectionName": "shared_sharepointonline",
+       "operationId": "HttpRequest"
+      },
+      "parameters": {
+       "dataset": "@parameters('CP Site URL (ffl_CPSiteUrl)')",
+       "parameters/method": "POST",
+       "parameters/uri": "_api/web/lists/getbytitle('Carbon Papers')/items(@{triggerBody()?['ID']})",
+       "parameters/headers": {
+        "Accept": "application/json;odata=nometadata",
+        "Content-Type": "application/json;odata=nometadata",
+        "X-HTTP-Method": "MERGE",
+        "IF-MATCH": "*"
+       },
+       "parameters/body": {
+        "PaperStatus": "@if(equals(outputs('Ask_a_person')?['body/outcome'],'Accept the letter'),'ACCEPTED','REFUSED')",
+        "AnsweredAt": "@utcNow()",
+        "AnsweredBy": "@first(outputs('Ask_a_person')?['body/responses'])?['responder']?['displayName']",
+        "AnswerNote": "@coalesce(first(outputs('Ask_a_person')?['body/responses'])?['comments'],'')"
+       }
+      },
+      "authentication": "@parameters('$authentication')"
+     }
+    }
+   },
+   "outputs": {}
+  }
+ },
+ "schemaVersion": "1.0.0.0"
+}

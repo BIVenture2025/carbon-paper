@@ -1,0 +1,51 @@
+/// What each page answers.
+table 'Guide Page'
+	lineageTag: 2c623824-d475-5e1e-bc11-253303a4dcd5
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d3156dd5-9b73-5979-b7b8-7396cc1ecf80
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Page
+		dataType: string
+		lineageTag: 3392ffb7-69ee-5517-a709-d5412e369584
+		summarizeBy: none
+		sourceColumn: Page
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Question
+		dataType: string
+		lineageTag: 0b1d6a18-5fa5-564a-bf87-d43e4261cd6a
+		summarizeBy: none
+		sourceColumn: Question
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'How to use it'
+		dataType: string
+		lineageTag: ad3ef8ae-3c0d-51bf-92b0-59123c54f2d1
+		summarizeBy: none
+		sourceColumn: How to use it
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Guide Page' = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"The bill","What will our carbon cost at Europe's border?","Click a product or a buyer to see its part."},{2,"Which letter","Which mill should we ask first for a proven number?","The letter that cuts most is on top."},{3,"Same product","What does the EU charge when nothing is proven, by origin?","Pick one of the six products."},{4,"Guide","What do the words mean, and what is made up?","Read this first if you are new."}},
+				    Result = #table(type table [Order = Int64.Type, Page = text, Question = text, #"How to use it" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

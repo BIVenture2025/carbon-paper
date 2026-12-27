@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "P54_CarbonPaper"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5659e260-ee2f-55df-b6a8-962670b43564"
+  }
+}

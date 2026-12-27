@@ -1,0 +1,24 @@
+relationship 616017f2-a533-5344-9906-e0452b184616
+	fromColumn: Shipment.'Buyer Name'
+	toColumn: Buyer.Buyer
+
+relationship 549bc36d-ba1f-59f5-9b49-5784ff497401
+	fromColumn: Shipment.'Product Name'
+	toColumn: Product.Product
+
+relationship d29e555c-6101-5b32-9df9-6519b305470b
+	fromColumn: Shipment.'Letter Code'
+	toColumn: Letter.'Letter Code'
+
+relationship 2d60909d-b43f-5d61-836d-0bf758c0e841
+	fromColumn: 'Origin Cost'.'Product Name'
+	toColumn: Product.Product
+
+relationship 3f0c5621-0a26-5a7e-a696-5376085951de
+	fromColumn: 'Letter Cost'.'Letter Code'
+	toColumn: Letter.'Letter Code'
+
+relationship bc379f6a-3422-55d6-b1bf-6bf61eca4f64
+	fromColumn: 'Letter Cost'.'Product Name'
+	toColumn: Product.Product
+

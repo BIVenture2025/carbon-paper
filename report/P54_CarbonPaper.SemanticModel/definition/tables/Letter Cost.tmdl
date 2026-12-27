@@ -1,0 +1,56 @@
+/// What one tonne costs with each mill's number.
+table 'Letter Cost'
+	lineageTag: 66b5b035-0683-5789-829b-7e79340eeb34
+
+	column 'Letter Code'
+		dataType: string
+		isHidden
+		lineageTag: a33d8755-bb1d-5c79-a396-c6f6df7f5e75
+		summarizeBy: none
+		sourceColumn: letter
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Name'
+		dataType: string
+		isHidden
+		lineageTag: f7c29d63-df00-5d9a-8003-281e6bad91e0
+		summarizeBy: none
+		sourceColumn: product
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mill Number'
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: e7cd9963-77e0-5dbf-9eee-4938e6d7ff1a
+		summarizeBy: none
+		sourceColumn: mill_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Per Tonne'
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 30f1af35-bdd2-577d-9429-8dc4637e71be
+		summarizeBy: none
+		sourceColumn: cost_per_tonne
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Letter Cost' = m
+		mode: import
+		source =
+				let
+				    Packed = Text.Combine({
+				        "H4sIAAAAAAAC/22Qu27DMAxF93yFP4AhLOrpsejSqQjQoaNhuwxqRLIDWQL6+ZUfQ/pY77lHJOU5JY5wj/NHHhKE0ft2yqEv2TAvqb1zbNM8TXx6vpwFvPBX1c8+LUBIGpzE2mi1s9f8T0wPSo1SAzkkMmJnm/I7lvDeLZ8c18ckOIPOCbODt8Tsqz52w43TwWtsFNHK1YMoNFiJjTAH+WOWgrHYWOPWgj4K19gF3q4AS+hqtenmJy0LOyCFzjabbOHJ5zBOYw5V+cjr6EtJoClXrROUO30DRj9JwGYBAAA="}),
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"letter", type text}, {"product", type text}, {"mill_number", type number}, {"cost_per_tonne", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

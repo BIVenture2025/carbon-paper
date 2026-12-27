@@ -1,0 +1,8 @@
+Title,Mill,Material,HowMade,Route,ExpectedNumber,MillNumber,Verifier,LetterYear,PaperStatus,RecordSource,MaterialBenchmark
+CP-1,Northmill,Wire rod,Blast furnace,C,2.25,,,,NONE,Sample,1.364
+CP-2,Rivermill,Wire rod,Scrap furnace,E,0.35,,,,NONE,Sample,0.066
+CP-3,Northmill,Steel sheet,Blast furnace,C,2.3,,,,NONE,Sample,1.37
+CP-4,Harbourmill,Steel sheet,Blast furnace,C,2.15,,,,NONE,Sample,1.37
+CP-5,Harbourmill,Steel sections,Blast furnace,C,2.2,,,,NONE,Sample,1.364
+CP-6,Rivermill,Steel sections,Scrap furnace,E,0.38,,,,NONE,Sample,0.066
+CP-7,Lakeside Smelter,Aluminium billet,First-time aluminium,K,1.65,,,,NONE,Sample,1.423

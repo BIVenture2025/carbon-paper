@@ -1,0 +1,12 @@
+letter,product,mill_number,cost_per_tonne
+CP-1,Hex bolts,2.25,83.0654
+CP-1,Nuts,2.25,83.0654
+CP-2,Hex bolts,0.35,28.2261
+CP-2,Nuts,0.35,28.2261
+CP-3,Washers,2.3,86.8816
+CP-3,Steel brackets,2.3,80.9422
+CP-4,Washers,2.15,73.9162
+CP-4,Steel brackets,2.15,67.9768
+CP-5,Steel frames,2.2,72.8042
+CP-6,Steel frames,0.38,24.8798
+CP-7,Aluminium profiles,1.65,27.9748

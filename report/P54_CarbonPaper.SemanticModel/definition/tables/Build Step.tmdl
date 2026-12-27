@@ -1,0 +1,51 @@
+/// How the parts work together.
+table 'Build Step'
+	lineageTag: 7f085fec-626b-5ee8-8ce4-74f2ca1013bc
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b5e01fef-c45c-57cf-ac38-e9b0d1aa7fc6
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Part
+		dataType: string
+		lineageTag: 8fd7f49c-40e1-5191-9bdf-aa00bda38032
+		summarizeBy: none
+		sourceColumn: Part
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'What it does'
+		dataType: string
+		lineageTag: 8307ad93-86bb-586e-a2cf-a52a67c559e3
+		summarizeBy: none
+		sourceColumn: What it does
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Why it is there'
+		dataType: string
+		lineageTag: 9e63de69-e2c1-5c34-8f6b-7e717db16aef
+		summarizeBy: none
+		sourceColumn: Why it is there
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Build Step' = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Fabric","Reads the EU's 122 tables and the lists, and prices every shipment","The EU corrected its file in 2026. One run brings in the next change"},{2,"Power Apps","Pick a shipment, type the mill's number, send the letter","Shows what one letter is worth before anyone asks for it"},{3,"Power Automate","Asks a person to check the letter, and writes the answer back","Only an accepted letter changes the cost"},{4,"This report","Reads a copy of the results","The public link does not touch the live list"}},
+				    Result = #table(type table [Order = Int64.Type, Part = text, #"What it does" = text, #"Why it is there" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

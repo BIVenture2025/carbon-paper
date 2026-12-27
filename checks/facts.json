@@ -1,0 +1,3092 @@
+{
+ "facts": [
+  {
+   "id": "all Shipments",
+   "dax": "[Shipments]",
+   "value": 180.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "all Tonnes Shipped",
+   "dax": "[Tonnes Shipped]",
+   "value": 1208.2,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "all No Letter",
+   "dax": "[No Letter]",
+   "value": 315859.171233,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "all Today",
+   "dax": "[Today]",
+   "value": 162722.729929,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "all All Letters",
+   "dax": "[All Letters]",
+   "value": 70207.301024,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "all Cut So Far",
+   "dax": "[Cut So Far]",
+   "value": 153136.441304,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "all Still To Win",
+   "dax": "[Still To Win]",
+   "value": 92515.428905,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "per tonne today",
+   "dax": "[Per Tonne Today]",
+   "value": 134.681948,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "buyers outside",
+   "dax": "[Buyers Outside]",
+   "value": 2.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "letters",
+   "dax": "[Letters]",
+   "value": 7.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "accepted",
+   "dax": "[Letters Accepted]",
+   "value": 2.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "sent back",
+   "dax": "[Letters Sent Back]",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts Shipments",
+   "dax": "CALCULATE ( [Shipments], Product[Product] = \"Hex bolts\" )",
+   "value": 70.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Product[Product] = \"Hex bolts\" )",
+   "value": 507.6,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts No Letter",
+   "dax": "CALCULATE ( [No Letter], Product[Product] = \"Hex bolts\" )",
+   "value": 152580.234611,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts Today",
+   "dax": "CALCULATE ( [Today], Product[Product] = \"Hex bolts\" )",
+   "value": 31196.595369,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts All Letters",
+   "dax": "CALCULATE ( [All Letters], Product[Product] = \"Hex bolts\" )",
+   "value": 31196.595369,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Product[Product] = \"Hex bolts\" )",
+   "value": 121383.639242,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Product[Product] = \"Hex bolts\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts Shipments",
+   "dax": "CALCULATE ( [Shipments], Product[Product] = \"Nuts\" )",
+   "value": 23.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Product[Product] = \"Nuts\" )",
+   "value": 149.1,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts No Letter",
+   "dax": "CALCULATE ( [No Letter], Product[Product] = \"Nuts\" )",
+   "value": 41051.749024,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts Today",
+   "dax": "CALCULATE ( [Today], Product[Product] = \"Nuts\" )",
+   "value": 9298.946962,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts All Letters",
+   "dax": "CALCULATE ( [All Letters], Product[Product] = \"Nuts\" )",
+   "value": 9298.946962,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Product[Product] = \"Nuts\" )",
+   "value": 31752.802062,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Product[Product] = \"Nuts\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers Shipments",
+   "dax": "CALCULATE ( [Shipments], Product[Product] = \"Washers\" )",
+   "value": 16.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Product[Product] = \"Washers\" )",
+   "value": 109.7,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers No Letter",
+   "dax": "CALCULATE ( [No Letter], Product[Product] = \"Washers\" )",
+   "value": 23971.140987,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers Today",
+   "dax": "CALCULATE ( [Today], Product[Product] = \"Washers\" )",
+   "value": 23971.140987,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers All Letters",
+   "dax": "CALCULATE ( [All Letters], Product[Product] = \"Washers\" )",
+   "value": 7022.926785,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Product[Product] = \"Washers\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Product[Product] = \"Washers\" )",
+   "value": 16948.214202,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets Shipments",
+   "dax": "CALCULATE ( [Shipments], Product[Product] = \"Steel brackets\" )",
+   "value": 30.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Product[Product] = \"Steel brackets\" )",
+   "value": 198.1,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets No Letter",
+   "dax": "CALCULATE ( [No Letter], Product[Product] = \"Steel brackets\" )",
+   "value": 47049.772875,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets Today",
+   "dax": "CALCULATE ( [Today], Product[Product] = \"Steel brackets\" )",
+   "value": 47049.772875,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets All Letters",
+   "dax": "CALCULATE ( [All Letters], Product[Product] = \"Steel brackets\" )",
+   "value": 13524.446752,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Product[Product] = \"Steel brackets\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Product[Product] = \"Steel brackets\" )",
+   "value": 33525.326123,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames Shipments",
+   "dax": "CALCULATE ( [Shipments], Product[Product] = \"Steel frames\" )",
+   "value": 19.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Product[Product] = \"Steel frames\" )",
+   "value": 115.9,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames No Letter",
+   "dax": "CALCULATE ( [No Letter], Product[Product] = \"Steel frames\" )",
+   "value": 36414.131046,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames Today",
+   "dax": "CALCULATE ( [Today], Product[Product] = \"Steel frames\" )",
+   "value": 36414.131046,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames All Letters",
+   "dax": "CALCULATE ( [All Letters], Product[Product] = \"Steel frames\" )",
+   "value": 5892.417014,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Product[Product] = \"Steel frames\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Product[Product] = \"Steel frames\" )",
+   "value": 30521.714032,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles Shipments",
+   "dax": "CALCULATE ( [Shipments], Product[Product] = \"Aluminium profiles\" )",
+   "value": 22.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Product[Product] = \"Aluminium profiles\" )",
+   "value": 127.8,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles No Letter",
+   "dax": "CALCULATE ( [No Letter], Product[Product] = \"Aluminium profiles\" )",
+   "value": 14792.14269,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles Today",
+   "dax": "CALCULATE ( [Today], Product[Product] = \"Aluminium profiles\" )",
+   "value": 14792.14269,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles All Letters",
+   "dax": "CALCULATE ( [All Letters], Product[Product] = \"Aluminium profiles\" )",
+   "value": 3271.968141,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Product[Product] = \"Aluminium profiles\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Product[Product] = \"Aluminium profiles\" )",
+   "value": 11520.174549,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hamburg buyer Shipments",
+   "dax": "CALCULATE ( [Shipments], Buyer[Buyer] = \"Hamburg buyer\" )",
+   "value": 58.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hamburg buyer Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Buyer[Buyer] = \"Hamburg buyer\" )",
+   "value": 401.8,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hamburg buyer No Letter",
+   "dax": "CALCULATE ( [No Letter], Buyer[Buyer] = \"Hamburg buyer\" )",
+   "value": 106913.372428,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hamburg buyer Today",
+   "dax": "CALCULATE ( [Today], Buyer[Buyer] = \"Hamburg buyer\" )",
+   "value": 58520.69673,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hamburg buyer All Letters",
+   "dax": "CALCULATE ( [All Letters], Buyer[Buyer] = \"Hamburg buyer\" )",
+   "value": 24336.643657,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hamburg buyer Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Buyer[Buyer] = \"Hamburg buyer\" )",
+   "value": 48392.675698,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hamburg buyer Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Buyer[Buyer] = \"Hamburg buyer\" )",
+   "value": 34184.053073,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hamburg buyer rule",
+   "dax": "IF ( CALCULATE ( [Buyer Rule], Buyer[Buyer] = \"Hamburg buyer\" ) = \"Pays\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aarhus buyer Shipments",
+   "dax": "CALCULATE ( [Shipments], Buyer[Buyer] = \"Aarhus buyer\" )",
+   "value": 4.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aarhus buyer Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Buyer[Buyer] = \"Aarhus buyer\" )",
+   "value": 24.7,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aarhus buyer No Letter",
+   "dax": "CALCULATE ( [No Letter], Buyer[Buyer] = \"Aarhus buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aarhus buyer Today",
+   "dax": "CALCULATE ( [Today], Buyer[Buyer] = \"Aarhus buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aarhus buyer All Letters",
+   "dax": "CALCULATE ( [All Letters], Buyer[Buyer] = \"Aarhus buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aarhus buyer Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Buyer[Buyer] = \"Aarhus buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aarhus buyer Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Buyer[Buyer] = \"Aarhus buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aarhus buyer rule",
+   "dax": "IF ( CALCULATE ( [Buyer Rule], Buyer[Buyer] = \"Aarhus buyer\" ) = \"Too small to pay\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Rotterdam buyer Shipments",
+   "dax": "CALCULATE ( [Shipments], Buyer[Buyer] = \"Rotterdam buyer\" )",
+   "value": 49.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Rotterdam buyer Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Buyer[Buyer] = \"Rotterdam buyer\" )",
+   "value": 325.6,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Rotterdam buyer No Letter",
+   "dax": "CALCULATE ( [No Letter], Buyer[Buyer] = \"Rotterdam buyer\" )",
+   "value": 88259.736939,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Rotterdam buyer Today",
+   "dax": "CALCULATE ( [Today], Buyer[Buyer] = \"Rotterdam buyer\" )",
+   "value": 46420.146697,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Rotterdam buyer All Letters",
+   "dax": "CALCULATE ( [All Letters], Buyer[Buyer] = \"Rotterdam buyer\" )",
+   "value": 18336.520839,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Rotterdam buyer Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Buyer[Buyer] = \"Rotterdam buyer\" )",
+   "value": 41839.590242,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Rotterdam buyer Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Buyer[Buyer] = \"Rotterdam buyer\" )",
+   "value": 28083.625857,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Rotterdam buyer rule",
+   "dax": "IF ( CALCULATE ( [Buyer Rule], Buyer[Buyer] = \"Rotterdam buyer\" ) = \"Pays\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Genoa buyer Shipments",
+   "dax": "CALCULATE ( [Shipments], Buyer[Buyer] = \"Genoa buyer\" )",
+   "value": 16.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Genoa buyer Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Buyer[Buyer] = \"Genoa buyer\" )",
+   "value": 112.5,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Genoa buyer No Letter",
+   "dax": "CALCULATE ( [No Letter], Buyer[Buyer] = \"Genoa buyer\" )",
+   "value": 32686.831813,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Genoa buyer Today",
+   "dax": "CALCULATE ( [Today], Buyer[Buyer] = \"Genoa buyer\" )",
+   "value": 16214.012376,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Genoa buyer All Letters",
+   "dax": "CALCULATE ( [All Letters], Buyer[Buyer] = \"Genoa buyer\" )",
+   "value": 7834.55451,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Genoa buyer Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Buyer[Buyer] = \"Genoa buyer\" )",
+   "value": 16472.819437,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Genoa buyer Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Buyer[Buyer] = \"Genoa buyer\" )",
+   "value": 8379.457866,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Genoa buyer rule",
+   "dax": "IF ( CALCULATE ( [Buyer Rule], Buyer[Buyer] = \"Genoa buyer\" ) = \"Pays\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Lyon buyer Shipments",
+   "dax": "CALCULATE ( [Shipments], Buyer[Buyer] = \"Lyon buyer\" )",
+   "value": 23.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Lyon buyer Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Buyer[Buyer] = \"Lyon buyer\" )",
+   "value": 142.1,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Lyon buyer No Letter",
+   "dax": "CALCULATE ( [No Letter], Buyer[Buyer] = \"Lyon buyer\" )",
+   "value": 37297.112124,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Lyon buyer Today",
+   "dax": "CALCULATE ( [Today], Buyer[Buyer] = \"Lyon buyer\" )",
+   "value": 23114.948163,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Lyon buyer All Letters",
+   "dax": "CALCULATE ( [All Letters], Buyer[Buyer] = \"Lyon buyer\" )",
+   "value": 8895.105094,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Lyon buyer Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Buyer[Buyer] = \"Lyon buyer\" )",
+   "value": 14182.163961,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Lyon buyer Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Buyer[Buyer] = \"Lyon buyer\" )",
+   "value": 14219.843069,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Lyon buyer rule",
+   "dax": "IF ( CALCULATE ( [Buyer Rule], Buyer[Buyer] = \"Lyon buyer\" ) = \"Pays\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Gdansk buyer Shipments",
+   "dax": "CALCULATE ( [Shipments], Buyer[Buyer] = \"Gdansk buyer\" )",
+   "value": 24.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Gdansk buyer Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Buyer[Buyer] = \"Gdansk buyer\" )",
+   "value": 175.1,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Gdansk buyer No Letter",
+   "dax": "CALCULATE ( [No Letter], Buyer[Buyer] = \"Gdansk buyer\" )",
+   "value": 50702.11793,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Gdansk buyer Today",
+   "dax": "CALCULATE ( [Today], Buyer[Buyer] = \"Gdansk buyer\" )",
+   "value": 18452.925964,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Gdansk buyer All Letters",
+   "dax": "CALCULATE ( [All Letters], Buyer[Buyer] = \"Gdansk buyer\" )",
+   "value": 10804.476924,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Gdansk buyer Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Buyer[Buyer] = \"Gdansk buyer\" )",
+   "value": 32249.191966,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Gdansk buyer Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Buyer[Buyer] = \"Gdansk buyer\" )",
+   "value": 7648.44904,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Gdansk buyer rule",
+   "dax": "IF ( CALCULATE ( [Buyer Rule], Buyer[Buyer] = \"Gdansk buyer\" ) = \"Pays\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Bilbao buyer Shipments",
+   "dax": "CALCULATE ( [Shipments], Buyer[Buyer] = \"Bilbao buyer\" )",
+   "value": 6.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Bilbao buyer Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Buyer[Buyer] = \"Bilbao buyer\" )",
+   "value": 26.4,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Bilbao buyer No Letter",
+   "dax": "CALCULATE ( [No Letter], Buyer[Buyer] = \"Bilbao buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Bilbao buyer Today",
+   "dax": "CALCULATE ( [Today], Buyer[Buyer] = \"Bilbao buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Bilbao buyer All Letters",
+   "dax": "CALCULATE ( [All Letters], Buyer[Buyer] = \"Bilbao buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Bilbao buyer Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Buyer[Buyer] = \"Bilbao buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Bilbao buyer Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Buyer[Buyer] = \"Bilbao buyer\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Bilbao buyer rule",
+   "dax": "IF ( CALCULATE ( [Buyer Rule], Buyer[Buyer] = \"Bilbao buyer\" ) = \"Too small to pay\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-1 Shipments",
+   "dax": "CALCULATE ( [Shipments], Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 69.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-1 Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 475.6,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-1 No Letter",
+   "dax": "CALCULATE ( [No Letter], Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 138865.31391,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-1 Today",
+   "dax": "CALCULATE ( [Today], Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 35719.562162,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-1 All Letters",
+   "dax": "CALCULATE ( [All Letters], Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 35719.562162,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-1 Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 103145.751748,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-1 Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-2 Shipments",
+   "dax": "CALCULATE ( [Shipments], Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 24.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-2 Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 181.1,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-2 No Letter",
+   "dax": "CALCULATE ( [No Letter], Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 54766.669725,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-2 Today",
+   "dax": "CALCULATE ( [Today], Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 4775.980169,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-2 All Letters",
+   "dax": "CALCULATE ( [All Letters], Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 4775.980169,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-2 Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 49990.689556,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-2 Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-3 Shipments",
+   "dax": "CALCULATE ( [Shipments], Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 22.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-3 Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 147.5,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-3 No Letter",
+   "dax": "CALCULATE ( [No Letter], Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 36608.463157,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-3 Today",
+   "dax": "CALCULATE ( [Today], Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 36608.463157,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-3 All Letters",
+   "dax": "CALCULATE ( [All Letters], Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 11441.80813,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-3 Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-3 Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 25166.655027,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-4 Shipments",
+   "dax": "CALCULATE ( [Shipments], Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 24.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-4 Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 160.3,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-4 No Letter",
+   "dax": "CALCULATE ( [No Letter], Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 34412.450705,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-4 Today",
+   "dax": "CALCULATE ( [Today], Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 34412.450705,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-4 All Letters",
+   "dax": "CALCULATE ( [All Letters], Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 9105.565408,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-4 Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-4 Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 25306.885298,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-5 Shipments",
+   "dax": "CALCULATE ( [Shipments], Letter[Letter] = \"Harbourmill, steel sections\" )",
+   "value": 13.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-5 Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Letter[Letter] = \"Harbourmill, steel sections\" )",
+   "value": 74.4,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-5 No Letter",
+   "dax": "CALCULATE ( [No Letter], Letter[Letter] = \"Harbourmill, steel sections\" )",
+   "value": 22762.380478,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-5 Today",
+   "dax": "CALCULATE ( [Today], Letter[Letter] = \"Harbourmill, steel sections\" )",
+   "value": 22762.380478,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-5 All Letters",
+   "dax": "CALCULATE ( [All Letters], Letter[Letter] = \"Harbourmill, steel sections\" )",
+   "value": 4890.151179,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-5 Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Letter[Letter] = \"Harbourmill, steel sections\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-5 Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Letter[Letter] = \"Harbourmill, steel sections\" )",
+   "value": 17872.229298,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-6 Shipments",
+   "dax": "CALCULATE ( [Shipments], Letter[Letter] = \"Rivermill, steel sections\" )",
+   "value": 6.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-6 Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Letter[Letter] = \"Rivermill, steel sections\" )",
+   "value": 41.5,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-6 No Letter",
+   "dax": "CALCULATE ( [No Letter], Letter[Letter] = \"Rivermill, steel sections\" )",
+   "value": 13651.750568,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-6 Today",
+   "dax": "CALCULATE ( [Today], Letter[Letter] = \"Rivermill, steel sections\" )",
+   "value": 13651.750568,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-6 All Letters",
+   "dax": "CALCULATE ( [All Letters], Letter[Letter] = \"Rivermill, steel sections\" )",
+   "value": 1002.265834,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-6 Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Letter[Letter] = \"Rivermill, steel sections\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-6 Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Letter[Letter] = \"Rivermill, steel sections\" )",
+   "value": 12649.484734,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-7 Shipments",
+   "dax": "CALCULATE ( [Shipments], Letter[Letter] = \"Lakeside Smelter, aluminium billet\" )",
+   "value": 22.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-7 Tonnes Shipped",
+   "dax": "CALCULATE ( [Tonnes Shipped], Letter[Letter] = \"Lakeside Smelter, aluminium billet\" )",
+   "value": 127.8,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-7 No Letter",
+   "dax": "CALCULATE ( [No Letter], Letter[Letter] = \"Lakeside Smelter, aluminium billet\" )",
+   "value": 14792.14269,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-7 Today",
+   "dax": "CALCULATE ( [Today], Letter[Letter] = \"Lakeside Smelter, aluminium billet\" )",
+   "value": 14792.14269,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-7 All Letters",
+   "dax": "CALCULATE ( [All Letters], Letter[Letter] = \"Lakeside Smelter, aluminium billet\" )",
+   "value": 3271.968141,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-7 Cut So Far",
+   "dax": "CALCULATE ( [Cut So Far], Letter[Letter] = \"Lakeside Smelter, aluminium billet\" )",
+   "value": 0.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "CP-7 Still To Win",
+   "dax": "CALCULATE ( [Still To Win], Letter[Letter] = \"Lakeside Smelter, aluminium billet\" )",
+   "value": 11520.174549,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "next letter",
+   "dax": "IF ( [Next Letter] = \"Harbourmill, steel sheet\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "next letter cut",
+   "dax": "[Next Letter Cut]",
+   "value": 25306.885298,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts Malaysia tonne",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Hex bolts\" )",
+   "value": 325.262784,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts Malaysia number",
+   "dax": "CALCULATE ( [Malaysia EU Number], Product[Product] = \"Hex bolts\" )",
+   "value": 4.801,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts Malaysia tonne, another origin clicked",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 325.262784,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts own numbers",
+   "dax": "CALCULATE ( [Own Numbers], Product[Product] = \"Hex bolts\" )",
+   "value": 32.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts note",
+   "dax": "IF ( LEFT ( CALCULATE ( [Listed Note], Product[Product] = \"Hex bolts\" ), 19 ) = \"The EU file has no \", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Algeria",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Algeria\" )",
+   "value": 162.178632,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Argentina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Argentina\" )",
+   "value": 114.186072,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Australia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Australia\" )",
+   "value": 162.178632,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Azerbaijan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Azerbaijan\" )",
+   "value": 188.483988,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Bosnia and Herzegovina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Bosnia and Herzegovina\" )",
+   "value": 144.973752,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Brazil",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Brazil\" )",
+   "value": 122.335752,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Canada",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Canada\" )",
+   "value": 115.091592,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Chile",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Chile\" )",
+   "value": 87.020472,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, China",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"China\" )",
+   "value": 467.791632,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Colombia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Colombia\" )",
+   "value": 133.201992,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, India",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"India\" )",
+   "value": 408.480072,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Indonesia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Indonesia\" )",
+   "value": 635.765592,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Iran",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Iran\" )",
+   "value": 81.587352,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Japan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 144.068232,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Kazakhstan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Kazakhstan\" )",
+   "value": 359.581992,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, South Korea",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"South Korea\" )",
+   "value": 205.10028,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Mexico",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Mexico\" )",
+   "value": 153.123432,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Myanmar",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Myanmar\" )",
+   "value": 202.972308,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, New Zealand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"New Zealand\" )",
+   "value": 145.879272,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, North Macedonia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"North Macedonia\" )",
+   "value": 219.271668,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Philippines",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Philippines\" )",
+   "value": 118.758948,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Russian Federation",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Russian Federation\" )",
+   "value": 181.194552,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Serbia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Serbia\" )",
+   "value": 111.469512,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, South Africa",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"South Africa\" )",
+   "value": 255.447192,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Taiwan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Taiwan\" )",
+   "value": 135.646896,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Thailand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Thailand\" )",
+   "value": 212.751924,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, T\u00fcrkiye",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"T\u00fcrkiye\" )",
+   "value": 382.219992,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Ukraine",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Ukraine\" )",
+   "value": 176.033088,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, United Kingdom",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"United Kingdom\" )",
+   "value": 141.351672,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, United States",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"United States\" )",
+   "value": 124.146792,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Uzbekistan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Uzbekistan\" )",
+   "value": 285.374628,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts, Vietnam",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Hex bolts\", 'Origin Cost'[Origin] = \"Vietnam\" )",
+   "value": 139.540632,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts letter low",
+   "dax": "CALCULATE ( [Lowest Letter Tonne], Product[Product] = \"Hex bolts\" )",
+   "value": 28.226087,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts letter high",
+   "dax": "CALCULATE ( [Highest Letter Tonne], Product[Product] = \"Hex bolts\" )",
+   "value": 83.065408,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts CP-1 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Hex bolts\", Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 83.065408,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Hex bolts CP-2 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Hex bolts\", Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 28.226087,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts Malaysia tonne",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Nuts\" )",
+   "value": 315.483168,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts Malaysia number",
+   "dax": "CALCULATE ( [Malaysia EU Number], Product[Product] = \"Nuts\" )",
+   "value": 4.693,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts Malaysia tonne, another origin clicked",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 315.483168,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts own numbers",
+   "dax": "CALCULATE ( [Own Numbers], Product[Product] = \"Nuts\" )",
+   "value": 32.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts note",
+   "dax": "IF ( LEFT ( CALCULATE ( [Listed Note], Product[Product] = \"Nuts\" ), 19 ) = \"The EU file has no \", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Algeria",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Algeria\" )",
+   "value": 162.178632,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Argentina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Argentina\" )",
+   "value": 114.186072,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Australia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Australia\" )",
+   "value": 170.328312,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Azerbaijan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Azerbaijan\" )",
+   "value": 195.728148,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Bosnia and Herzegovina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Bosnia and Herzegovina\" )",
+   "value": 165.800712,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Brazil",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Brazil\" )",
+   "value": 158.556552,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Canada",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Canada\" )",
+   "value": 154.028952,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Chile",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Chile\" )",
+   "value": 87.020472,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, China",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"China\" )",
+   "value": 347.357472,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Colombia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Colombia\" )",
+   "value": 157.651032,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, India",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"India\" )",
+   "value": 355.959912,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Indonesia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Indonesia\" )",
+   "value": 663.836712,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Iran",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Iran\" )",
+   "value": 74.343192,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Japan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 167.611752,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Kazakhstan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Kazakhstan\" )",
+   "value": 359.581992,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, South Korea",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"South Korea\" )",
+   "value": 262.14804,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Mexico",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Mexico\" )",
+   "value": 167.611752,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Myanmar",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Myanmar\" )",
+   "value": 257.303508,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, New Zealand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"New Zealand\" )",
+   "value": 163.989672,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, North Macedonia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"North Macedonia\" )",
+   "value": 253.681428,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Philippines",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Philippines\" )",
+   "value": 118.758948,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Russian Federation",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Russian Federation\" )",
+   "value": 181.194552,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Serbia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Serbia\" )",
+   "value": 111.469512,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, South Africa",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"South Africa\" )",
+   "value": 255.447192,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Taiwan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Taiwan\" )",
+   "value": 135.646896,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Thailand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Thailand\" )",
+   "value": 397.568556,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, T\u00fcrkiye",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"T\u00fcrkiye\" )",
+   "value": 233.714712,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Ukraine",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Ukraine\" )",
+   "value": 202.293168,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, United Kingdom",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"United Kingdom\" )",
+   "value": 160.367592,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, United States",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"United States\" )",
+   "value": 164.895192,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Uzbekistan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Uzbekistan\" )",
+   "value": 285.374628,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts, Vietnam",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Nuts\", 'Origin Cost'[Origin] = \"Vietnam\" )",
+   "value": 158.556552,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts letter low",
+   "dax": "CALCULATE ( [Lowest Letter Tonne], Product[Product] = \"Nuts\" )",
+   "value": 28.226087,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts letter high",
+   "dax": "CALCULATE ( [Highest Letter Tonne], Product[Product] = \"Nuts\" )",
+   "value": 83.065408,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts CP-1 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Nuts\", Letter[Letter] = \"Northmill, wire rod\" )",
+   "value": 83.065408,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nuts CP-2 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Nuts\", Letter[Letter] = \"Rivermill, wire rod\" )",
+   "value": 28.226087,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers Malaysia tonne",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Washers\" )",
+   "value": 281.888376,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers Malaysia number",
+   "dax": "CALCULATE ( [Malaysia EU Number], Product[Product] = \"Washers\" )",
+   "value": 4.322,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers Malaysia tonne, another origin clicked",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 281.888376,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers own numbers",
+   "dax": "CALCULATE ( [Own Numbers], Product[Product] = \"Washers\" )",
+   "value": 32.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers note",
+   "dax": "IF ( LEFT ( CALCULATE ( [Listed Note], Product[Product] = \"Washers\" ), 19 ) = \"The EU file has no \", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Algeria",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Algeria\" )",
+   "value": 162.178632,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Argentina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Argentina\" )",
+   "value": 114.186072,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Australia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Australia\" )",
+   "value": 154.934472,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Azerbaijan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Azerbaijan\" )",
+   "value": 87.971268,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Bosnia and Herzegovina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Bosnia and Herzegovina\" )",
+   "value": 108.752952,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Brazil",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Brazil\" )",
+   "value": 60.760392,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Canada",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Canada\" )",
+   "value": 48.083112,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Chile",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Chile\" )",
+   "value": 87.925992,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, China",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"China\" )",
+   "value": 302.986992,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Colombia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Colombia\" )",
+   "value": 90.642552,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, India",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"India\" )",
+   "value": 355.959912,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Indonesia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Indonesia\" )",
+   "value": 663.836712,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Iran",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Iran\" )",
+   "value": 75.248712,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Japan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 96.981192,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Kazakhstan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Kazakhstan\" )",
+   "value": 359.581992,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, South Korea",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"South Korea\" )",
+   "value": 115.4538,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Mexico",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Mexico\" )",
+   "value": 138.635112,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Myanmar",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Myanmar\" )",
+   "value": 111.514788,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, New Zealand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"New Zealand\" )",
+   "value": 114.186072,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, North Macedonia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"North Macedonia\" )",
+   "value": 160.412868,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Philippines",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Philippines\" )",
+   "value": 121.475508,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Russian Federation",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Russian Federation\" )",
+   "value": 181.194552,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Serbia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Serbia\" )",
+   "value": 112.375032,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, South Africa",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"South Africa\" )",
+   "value": 255.447192,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Taiwan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Taiwan\" )",
+   "value": 135.646896,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Thailand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Thailand\" )",
+   "value": 212.751924,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, T\u00fcrkiye",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"T\u00fcrkiye\" )",
+   "value": 201.115992,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Ukraine",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Ukraine\" )",
+   "value": 128.946048,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, United Kingdom",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"United Kingdom\" )",
+   "value": 105.130872,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, United States",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"United States\" )",
+   "value": 56.232792,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Uzbekistan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Uzbekistan\" )",
+   "value": 285.374628,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers, Vietnam",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Washers\", 'Origin Cost'[Origin] = \"Vietnam\" )",
+   "value": 108.752952,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers letter low",
+   "dax": "CALCULATE ( [Lowest Letter Tonne], Product[Product] = \"Washers\" )",
+   "value": 73.916157,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers letter high",
+   "dax": "CALCULATE ( [Highest Letter Tonne], Product[Product] = \"Washers\" )",
+   "value": 86.881557,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers CP-3 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Washers\", Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 86.881557,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Washers CP-4 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Washers\", Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 73.916157,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets Malaysia tonne",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Steel brackets\" )",
+   "value": 256.21071,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets Malaysia number",
+   "dax": "CALCULATE ( [Malaysia EU Number], Product[Product] = \"Steel brackets\" )",
+   "value": 4.151,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets Malaysia tonne, another origin clicked",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 256.21071,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets own numbers",
+   "dax": "CALCULATE ( [Own Numbers], Product[Product] = \"Steel brackets\" )",
+   "value": 32.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets note",
+   "dax": "IF ( LEFT ( CALCULATE ( [Listed Note], Product[Product] = \"Steel brackets\" ), 19 ) = \"The EU file has no \", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Algeria",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Algeria\" )",
+   "value": 151.985358,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Argentina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Argentina\" )",
+   "value": 123.008718,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Australia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Australia\" )",
+   "value": 151.985358,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Azerbaijan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Azerbaijan\" )",
+   "value": 1.360338,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Bosnia and Herzegovina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Bosnia and Herzegovina\" )",
+   "value": 87.693438,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Brazil",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Brazil\" )",
+   "value": 36.984318,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Canada",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Canada\" )",
+   "value": 17.062878,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Chile",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Chile\" )",
+   "value": 65.960958,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, China",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"China\" )",
+   "value": 158.86731,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Colombia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Colombia\" )",
+   "value": 142.024638,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, India",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"India\" )",
+   "value": 324.939678,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Indonesia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Indonesia\" )",
+   "value": 627.383358,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Iran",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Iran\" )",
+   "value": 56.000238,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Japan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 73.205118,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Kazakhstan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Kazakhstan\" )",
+   "value": 365.688078,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, South Korea",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"South Korea\" )",
+   "value": 74.472846,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Mexico",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Mexico\" )",
+   "value": 134.780478,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Myanmar",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Myanmar\" )",
+   "value": 31.242498,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, New Zealand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"New Zealand\" )",
+   "value": 100.370718,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, North Macedonia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"North Macedonia\" )",
+   "value": 127.227618,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Philippines",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Philippines\" )",
+   "value": 55.691538,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Russian Federation",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Russian Federation\" )",
+   "value": 205.411038,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Serbia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Serbia\" )",
+   "value": 98.559678,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, South Africa",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"South Africa\" )",
+   "value": 262.458798,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Taiwan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Taiwan\" )",
+   "value": 91.587174,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Thailand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Thailand\" )",
+   "value": 167.976018,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, T\u00fcrkiye",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"T\u00fcrkiye\" )",
+   "value": 114.225174,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Ukraine",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Ukraine\" )",
+   "value": 110.603094,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, United Kingdom",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"United Kingdom\" )",
+   "value": 106.709358,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, United States",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"United States\" )",
+   "value": 10.724238,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Uzbekistan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Uzbekistan\" )",
+   "value": 279.354978,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets, Vietnam",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel brackets\", 'Origin Cost'[Origin] = \"Vietnam\" )",
+   "value": 94.937598,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets letter low",
+   "dax": "CALCULATE ( [Lowest Letter Tonne], Product[Product] = \"Steel brackets\" )",
+   "value": 67.976769,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets letter high",
+   "dax": "CALCULATE ( [Highest Letter Tonne], Product[Product] = \"Steel brackets\" )",
+   "value": 80.942169,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets CP-3 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Steel brackets\", Letter[Letter] = \"Northmill, steel sheet\" )",
+   "value": 80.942169,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel brackets CP-4 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Steel brackets\", Letter[Letter] = \"Harbourmill, steel sheet\" )",
+   "value": 67.976769,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames Malaysia tonne",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Steel frames\" )",
+   "value": 338.884686,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames Malaysia number",
+   "dax": "CALCULATE ( [Malaysia EU Number], Product[Product] = \"Steel frames\" )",
+   "value": 5.064,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames Malaysia tonne, another origin clicked",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 338.884686,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames own numbers",
+   "dax": "CALCULATE ( [Own Numbers], Product[Product] = \"Steel frames\" )",
+   "value": 32.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames note",
+   "dax": "IF ( LEFT ( CALCULATE ( [Listed Note], Product[Product] = \"Steel frames\" ), 19 ) = \"The EU file has no \", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Algeria",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Algeria\" )",
+   "value": 153.796398,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Argentina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Argentina\" )",
+   "value": 152.890878,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Australia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Australia\" )",
+   "value": 170.095758,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Azerbaijan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Azerbaijan\" )",
+   "value": 159.826338,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Bosnia and Herzegovina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Bosnia and Herzegovina\" )",
+   "value": 138.402558,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Brazil",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Brazil\" )",
+   "value": 143.835678,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Canada",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Canada\" )",
+   "value": 143.835678,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Chile",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Chile\" )",
+   "value": 110.331438,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, China",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"China\" )",
+   "value": 426.810678,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Colombia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Colombia\" )",
+   "value": 204.505518,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, India",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"India\" )",
+   "value": 417.302718,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Indonesia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Indonesia\" )",
+   "value": 627.383358,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Iran",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Iran\" )",
+   "value": 111.236958,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Japan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 147.457758,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Kazakhstan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Kazakhstan\" )",
+   "value": 365.688078,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, South Korea",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"South Korea\" )",
+   "value": 230.222286,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Mexico",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Mexico\" )",
+   "value": 151.079838,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Myanmar",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Myanmar\" )",
+   "value": 233.173458,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, New Zealand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"New Zealand\" )",
+   "value": 142.930158,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, North Macedonia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"North Macedonia\" )",
+   "value": 232.267938,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Philippines",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Philippines\" )",
+   "value": 186.086418,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Russian Federation",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Russian Federation\" )",
+   "value": 205.411038,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Serbia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Serbia\" )",
+   "value": 104.898318,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, South Africa",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"South Africa\" )",
+   "value": 262.458798,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Taiwan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Taiwan\" )",
+   "value": 99.736854,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Thailand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Thailand\" )",
+   "value": 377.151138,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, T\u00fcrkiye",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"T\u00fcrkiye\" )",
+   "value": 380.176398,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Ukraine",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Ukraine\" )",
+   "value": 189.383334,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, United Kingdom",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"United Kingdom\" )",
+   "value": 155.607438,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, United States",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"United States\" )",
+   "value": 142.930158,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Uzbekistan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Uzbekistan\" )",
+   "value": 261.244578,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames, Vietnam",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Steel frames\", 'Origin Cost'[Origin] = \"Vietnam\" )",
+   "value": 137.497038,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames letter low",
+   "dax": "CALCULATE ( [Lowest Letter Tonne], Product[Product] = \"Steel frames\" )",
+   "value": 24.879779,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames letter high",
+   "dax": "CALCULATE ( [Highest Letter Tonne], Product[Product] = \"Steel frames\" )",
+   "value": 72.80422,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames CP-5 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Steel frames\", Letter[Letter] = \"Harbourmill, steel sections\" )",
+   "value": 72.80422,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Steel frames CP-6 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Steel frames\", Letter[Letter] = \"Rivermill, steel sections\" )",
+   "value": 24.879779,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles Malaysia tonne",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Aluminium profiles\" )",
+   "value": 126.470274,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles Malaysia number",
+   "dax": "CALCULATE ( [Malaysia EU Number], Product[Product] = \"Aluminium profiles\" )",
+   "value": 2.72,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles Malaysia tonne, another origin clicked",
+   "dax": "CALCULATE ( [Malaysia Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 126.470274,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles own numbers",
+   "dax": "CALCULATE ( [Own Numbers], Product[Product] = \"Aluminium profiles\" )",
+   "value": 67.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles note",
+   "dax": "IF ( LEFT ( CALCULATE ( [Listed Note], Product[Product] = \"Aluminium profiles\" ), 19 ) = \"The EU file has a n\", 1, 0 )",
+   "value": 1.0,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Algeria",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Algeria\" )",
+   "value": 92.840496,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Argentina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Argentina\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Australia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Australia\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Azerbaijan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Azerbaijan\" )",
+   "value": 73.044594,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Bangladesh",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Bangladesh\" )",
+   "value": 162.565536,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Bahrain",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Bahrain\" )",
+   "value": 81.194274,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Bolivia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Bolivia\" )",
+   "value": 52.092096,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Bosnia and Herzegovina",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Bosnia and Herzegovina\" )",
+   "value": 157.167402,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Brazil",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Brazil\" )",
+   "value": 66.705954,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Cameroon",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Cameroon\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Canada",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Canada\" )",
+   "value": 89.343954,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Chile",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Chile\" )",
+   "value": 52.092096,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, China",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"China\" )",
+   "value": 322.153146,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Colombia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Colombia\" )",
+   "value": 102.801216,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Costa Rica",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Costa Rica\" )",
+   "value": 137.210976,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Ecuador",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Ecuador\" )",
+   "value": 187.920096,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Egypt",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Egypt\" )",
+   "value": 154.088634,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, El Salvador",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"El Salvador\" )",
+   "value": 188.825616,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Ghana",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Ghana\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Guatemala",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Guatemala\" )",
+   "value": 188.825616,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, India",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"India\" )",
+   "value": 192.029922,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Indonesia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Indonesia\" )",
+   "value": 67.611474,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Iran",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Iran\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Israel",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Israel\" )",
+   "value": 65.674896,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Japan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Japan\" )",
+   "value": 104.612256,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Jordan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Jordan\" )",
+   "value": 52.092096,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Kazakhstan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Kazakhstan\" )",
+   "value": 82.099794,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Kenya",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Kenya\" )",
+   "value": 81.974256,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, South Korea",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"South Korea\" )",
+   "value": 123.628176,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Kuwait",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Kuwait\" )",
+   "value": 66.580416,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Malaysia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Malaysia\" )",
+   "value": 126.470274,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Mexico",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Mexico\" )",
+   "value": 116.384016,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Montenegro",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Montenegro\" )",
+   "value": 87.532914,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Morocco",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Morocco\" )",
+   "value": 55.714176,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Mozambique",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Mozambique\" )",
+   "value": 256.955706,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, New Zealand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"New Zealand\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Nicaragua",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Nicaragua\" )",
+   "value": 52.092096,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Nigeria",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Nigeria\" )",
+   "value": 109.139856,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Oman",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Oman\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Pakistan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Pakistan\" )",
+   "value": 126.344736,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Peru",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Peru\" )",
+   "value": 176.148336,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Philippines",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Philippines\" )",
+   "value": 53.903136,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Qatar",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Qatar\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Russian Federation",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Russian Federation\" )",
+   "value": 107.454354,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Saudi Arabia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Saudi Arabia\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Serbia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Serbia\" )",
+   "value": 193.353216,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Singapore",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Singapore\" )",
+   "value": 170.715216,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, South Africa",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"South Africa\" )",
+   "value": 82.099794,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Sri Lanka",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Sri Lanka\" )",
+   "value": 104.612256,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Syria",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Syria\" )",
+   "value": 53.903136,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Taiwan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Taiwan\" )",
+   "value": 52.092096,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Tajikistan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Tajikistan\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Tanzania",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Tanzania\" )",
+   "value": 63.863856,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Thailand",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Thailand\" )",
+   "value": 104.612256,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Tunisia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Tunisia\" )",
+   "value": 78.352176,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, T\u00fcrkiye",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"T\u00fcrkiye\" )",
+   "value": 218.923866,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Uganda",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Uganda\" )",
+   "value": 55.714176,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Ukraine",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Ukraine\" )",
+   "value": 53.903136,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, United Arab Emirates",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"United Arab Emirates\" )",
+   "value": 81.194274,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, United Kingdom",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"United Kingdom\" )",
+   "value": 76.666674,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, United States",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"United States\" )",
+   "value": 86.44629,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Uruguay",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Uruguay\" )",
+   "value": 228.668496,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Uzbekistan",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Uzbekistan\" )",
+   "value": 105.517776,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Venezuela",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Venezuela\" )",
+   "value": 65.800434,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Vietnam",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Vietnam\" )",
+   "value": 172.526256,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Zambia",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Zambia\" )",
+   "value": 62.958336,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles, Zimbabwe",
+   "dax": "CALCULATE ( [Origin Tonne], Product[Product] = \"Aluminium profiles\", 'Origin Cost'[Origin] = \"Zimbabwe\" )",
+   "value": 52.997616,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles letter low",
+   "dax": "CALCULATE ( [Lowest Letter Tonne], Product[Product] = \"Aluminium profiles\" )",
+   "value": 27.974764,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles letter high",
+   "dax": "CALCULATE ( [Highest Letter Tonne], Product[Product] = \"Aluminium profiles\" )",
+   "value": 27.974764,
+   "tol": 0.02,
+   "source": "facts.py"
+  },
+  {
+   "id": "Aluminium profiles CP-7 tonne",
+   "dax": "CALCULATE ( [Letter Tonne], Product[Product] = \"Aluminium profiles\", Letter[Letter] = \"Lakeside Smelter, aluminium billet\" )",
+   "value": 27.974764,
+   "tol": 0.02,
+   "source": "facts.py"
+  }
+ ],
+ "outcomes": {}
+}

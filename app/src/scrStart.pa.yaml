@@ -1,0 +1,307 @@
+Screens:
+  scrStart:
+    Properties:
+      Fill: =nfColor.Surface
+      OnVisible: |-
+        =UpdateContext({ locBusy: true });
+        Concurrent(Refresh('Carbon Products'), Refresh('Carbon Papers'), Refresh('Carbon Shipments'));
+        Concurrent(ClearCollect(colP, 'Carbon Products'), ClearCollect(colL, 'Carbon Papers'), ClearCollect(colRaw, 'Carbon Shipments'));
+        ClearCollect(colB, ForAll(Distinct(colRaw, Buyer) As d, { Who: d.Value, Bought: Sum(Filter(colRaw, Buyer = d.Value), Tonnes) }));
+        ClearCollect(colS, AddColumns(colRaw,
+            Pays, LookUp(colB, Who = Buyer).Bought > cpLimit,
+            EUCost, With({ p: LookUp(colP, Title = Product), b: LookUp(colB, Who = Buyer).Bought }, If(b > cpLimit, Tonnes * EUPrice * cpEU(p.EUNumber, p.EUBenchmark), 0)),
+            NowCost, With({ p: LookUp(colP, Title = Product), l: LookUp(colL, Title = PaperId), b: LookUp(colB, Who = Buyer).Bought },
+                If(b <= cpLimit, 0, l.PaperStatus = "ACCEPTED", Tonnes * EUPrice * cpOwn(p.OwnMaking, p.MaterialPerTonne, l.MillNumber, p.ProcessBenchmark, l.MaterialBenchmark), Tonnes * EUPrice * cpEU(p.EUNumber, p.EUBenchmark))),
+            BestCost, With({ p: LookUp(colP, Title = Product), l: LookUp(colL, Title = PaperId), b: LookUp(colB, Who = Buyer).Bought },
+                If(b <= cpLimit, 0, Tonnes * EUPrice * cpOwn(p.OwnMaking, p.MaterialPerTonne, If(l.PaperStatus = "ACCEPTED", l.MillNumber, l.ExpectedNumber), p.ProcessBenchmark, l.MaterialBenchmark)))));
+        ClearCollect(colL2, SortByColumns(ForAll(colL As l, Patch(l, { Saves: Sum(Filter(colS, PaperId = l.Title), EUCost - BestCost), Ships: CountRows(Filter(colS, PaperId = l.Title)) })), "Saves", SortOrder.Descending));
+        Set(gblEU, Sum(colS, EUCost)); Set(gblNow, Sum(colS, NowCost)); Set(gblYes, CountRows(Filter(colL, PaperStatus = "ACCEPTED")));
+        UpdateContext({ locBusy: false })
+    Children:
+      - cntStartRoot:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            LayoutDirection: =LayoutDirection.Vertical
+            LayoutGap: =0
+            DropShadow: =DropShadow.None
+            LayoutAlignItems: =LayoutAlignItems.Center
+            Width: =Parent.Width
+            Height: =Parent.Height
+            Fill: =nfColor.Surface
+          Children:
+            - cntStartBody:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =nfSpace.Md
+                  DropShadow: =DropShadow.None
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  FillPortions: =1
+                  Width: =Min(Parent.Width, 1040)
+                  Height: =Parent.Height
+                  LayoutMinHeight: =0
+                  LayoutOverflowY: =LayoutOverflow.Scroll
+                  PaddingTop: =nfSpace.Xl
+                  PaddingBottom: =nfSpace.Xl
+                  PaddingLeft: =nfSpace.Xl
+                  PaddingRight: =nfSpace.Xl
+                Children:
+                  - txtStTitle:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: ="Cost at Europe's border"
+                        Size: =48
+                        Color: =nfColor.TextStrong
+                        Wrap: =true
+                        AccessibleLabel: ="Cost at Europe's border"
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        FontWeight: =FontWeight.Bold
+                  - cntStBill:
+                      Control: GroupContainer@1.5.0
+                      Variant: AutoLayout
+                      Properties:
+                        LayoutDirection: =LayoutDirection.Vertical
+                        LayoutGap: =nfSpace.Xs
+                        DropShadow: =DropShadow.None
+                        LayoutAlignItems: =LayoutAlignItems.Stretch
+                        FillPortions: =0
+                        LayoutMinHeight: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Height: =284
+                        RadiusTopLeft: =nfRadius.Lg
+                        RadiusTopRight: =nfRadius.Lg
+                        RadiusBottomLeft: =nfRadius.Lg
+                        RadiusBottomRight: =nfRadius.Lg
+                        PaddingTop: =nfSpace.Lg
+                        PaddingBottom: =nfSpace.Lg
+                        PaddingLeft: =nfSpace.Lg
+                        PaddingRight: =nfSpace.Lg
+                        Fill: =nfColor.Canvas
+                      Children:
+                        - txtStNowCap:
+                            Control: ModernText@1.0.0
+                            Properties:
+                              Text: =If(gblYes = 0, "2026 so far, nothing proven", "2026 so far, with " & gblYes & If(gblYes = 1, " letter", " letters") & " accepted")
+                              Size: =28
+                              Color: =nfColor.TextMuted
+                              Wrap: =true
+                              AccessibleLabel: =If(gblYes = 0, "2026 so far, nothing proven", "2026 so far, with " & gblYes & If(gblYes = 1, " letter", " letters") & " accepted")
+                              AutoHeight: =true
+                              AlignInContainer: =AlignInContainer.Stretch
+                              PaddingTop: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              PaddingRight: =0
+                        - txtStNow:
+                            Control: ModernText@1.0.0
+                            Properties:
+                              Text: =cpEuro(gblNow)
+                              Size: =88
+                              Color: =nfColor.TextStrong
+                              Wrap: =true
+                              AccessibleLabel: =cpEuro(gblNow)
+                              AutoHeight: =true
+                              AlignInContainer: =AlignInContainer.Stretch
+                              PaddingTop: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              PaddingRight: =0
+                              FontWeight: =FontWeight.Bold
+                        - txtStEU:
+                            Control: ModernText@1.0.0
+                            Properties:
+                              Text: |-
+                                ="No letters: " & cpEuro(gblEU) & ". The buyer pays."
+                              Size: =28
+                              Color: =nfColor.TextMuted
+                              Wrap: =true
+                              AccessibleLabel: |-
+                                ="No letters: " & cpEuro(gblEU) & ". The buyer pays."
+                              AutoHeight: =true
+                              AlignInContainer: =AlignInContainer.Stretch
+                              PaddingTop: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              PaddingRight: =0
+                  - btnStPick:
+                      Control: Classic/Button@2.2.0
+                      Properties:
+                        Text: ="Pick a shipment"
+                        OnSelect: =Navigate(scrPick, ScreenTransition.None)
+                        Height: =120
+                        Size: =28.5
+                        Font: =Font.'Segoe UI'
+                        FontWeight: =FontWeight.Semibold
+                        Fill: =nfColor.Primary
+                        HoverFill: =nfColor.PrimaryHover
+                        PressedFill: =nfColor.PrimaryHover
+                        Color: =nfColor.TextOnPrimary
+                        HoverColor: =nfColor.TextOnPrimary
+                        PressedColor: =nfColor.TextOnPrimary
+                        BorderColor: =nfColor.Primary
+                        HoverBorderColor: =nfColor.Primary
+                        PressedBorderColor: =nfColor.Primary
+                        BorderThickness: =2
+                        BorderStyle: =BorderStyle.Solid
+                        FocusedBorderColor: =nfColor.TextStrong
+                        FocusedBorderThickness: =4
+                        DisabledFill: =nfColor.SurfaceAlt
+                        DisabledColor: =nfColor.TextMuted
+                        DisabledBorderColor: =nfColor.SurfaceAlt
+                        AlignInContainer: =AlignInContainer.Stretch
+                        LayoutMinHeight: =120
+                        LayoutMinWidth: =0
+                        FillPortions: =0
+                        RadiusTopLeft: =nfRadius.Lg
+                        RadiusTopRight: =nfRadius.Lg
+                        RadiusBottomLeft: =nfRadius.Lg
+                        RadiusBottomRight: =nfRadius.Lg
+                  - txtStLetters:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: ="Letters from the mills, biggest saving first"
+                        Size: =28
+                        Color: =nfColor.TextMuted
+                        Wrap: =true
+                        AccessibleLabel: ="Letters from the mills, biggest saving first"
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                  - galLeAll:
+                      Control: Gallery@2.15.0
+                      Variant: Vertical
+                      Properties:
+                        Items: =colL2
+                        TemplateSize: =156
+                        TemplatePadding: =0
+                        ShowScrollbar: =false
+                        AccessibleLabel: ="Letters from the mills"
+                        TabIndex: =0
+                        LoadingSpinner: =LoadingSpinner.Data
+                        FillPortions: =0
+                        Height: =CountRows(colL2) * 156
+                        LayoutMinHeight: =0
+                      Children:
+                        - cntLeRow:
+                            Control: GroupContainer@1.5.0
+                            Variant: AutoLayout
+                            Properties:
+                              LayoutDirection: =LayoutDirection.Vertical
+                              LayoutGap: =nfSpace.Xs
+                              DropShadow: =DropShadow.None
+                              LayoutAlignItems: =LayoutAlignItems.Stretch
+                              Width: =Parent.TemplateWidth
+                              Height: =Parent.TemplateHeight - nfSpace.Sm
+                              LayoutMinHeight: =0
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              PaddingTop: =nfSpace.Md
+                              PaddingBottom: =nfSpace.Md
+                              PaddingLeft: =nfSpace.Md
+                              PaddingRight: =nfSpace.Md
+                              Fill: =nfColor.Canvas
+                            Children:
+                              - cntLeTop:
+                                  Control: GroupContainer@1.5.0
+                                  Variant: AutoLayout
+                                  Properties:
+                                    LayoutDirection: =LayoutDirection.Horizontal
+                                    LayoutGap: =nfSpace.Sm
+                                    DropShadow: =DropShadow.None
+                                    Height: =56
+                                    LayoutMinHeight: =56
+                                    FillPortions: =0
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    LayoutAlignItems: =LayoutAlignItems.Center
+                                  Children:
+                                    - txtLeMill:
+                                        Control: ModernText@1.0.0
+                                        Properties:
+                                          Text: =ThisItem.Mill
+                                          Size: =32
+                                          Color: =nfColor.TextStrong
+                                          Wrap: =false
+                                          AccessibleLabel: =ThisItem.Mill
+                                          AutoHeight: =true
+                                          AlignInContainer: =AlignInContainer.Center
+                                          PaddingTop: =0
+                                          PaddingBottom: =0
+                                          PaddingLeft: =0
+                                          PaddingRight: =0
+                                          FillPortions: =1
+                                          FontWeight: =FontWeight.Semibold
+                                    - txtLePill:
+                                        Control: ModernText@1.0.0
+                                        Properties:
+                                          Text: =cpWord(ThisItem.PaperStatus)
+                                          Size: =26
+                                          Color: =Switch(cpKind(ThisItem.PaperStatus), "OK", nfColor.SuccessText, "HIGH", nfColor.DangerText, "MED", nfColor.WarnText, "INFO", nfColor.InfoText, nfColor.NeutralText)
+                                          Wrap: =false
+                                          Fill: =Switch(cpKind(ThisItem.PaperStatus), "OK", nfColor.SuccessFill, "HIGH", nfColor.DangerFill, "MED", nfColor.WarnFill, "INFO", nfColor.InfoFill, nfColor.NeutralFill)
+                                          AccessibleLabel: =cpWord(ThisItem.PaperStatus)
+                                          Align: =Align.Center
+                                          VerticalAlign: =VerticalAlign.Middle
+                                          Height: =56
+                                          Width: =252
+                                          LayoutMinHeight: =56
+                                          LayoutMinWidth: =0
+                                          FillPortions: =0
+                                          PaddingTop: =0
+                                          PaddingBottom: =0
+                                          RadiusTopLeft: =nfRadius.Pill
+                                          RadiusTopRight: =nfRadius.Pill
+                                          RadiusBottomLeft: =nfRadius.Pill
+                                          RadiusBottomRight: =nfRadius.Pill
+                                          FontWeight: =FontWeight.Semibold
+                              - txtLeSub:
+                                  Control: ModernText@1.0.0
+                                  Properties:
+                                    Text: =ThisItem.Material & If(ThisItem.PaperStatus = "ACCEPTED", ", cut ", ", could cut ") & cpEuro(ThisItem.Saves) & " on " & ThisItem.Ships & " shipments"
+                                    Size: =28
+                                    Color: =nfColor.TextMuted
+                                    Wrap: =true
+                                    AccessibleLabel: =ThisItem.Material & If(ThisItem.PaperStatus = "ACCEPTED", ", cut ", ", could cut ") & cpEuro(ThisItem.Saves) & " on " & ThisItem.Ships & " shipments"
+                                    AutoHeight: =false
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    PaddingTop: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    Height: =44
+                                    LayoutMinHeight: =44
+                  - txtStFoot:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: ="Made-up factory. EU values and prices are real."
+                        Size: =28
+                        Color: =nfColor.TextMuted
+                        Wrap: =true
+                        AccessibleLabel: ="Made-up factory. EU values and prices are real."
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        Align: =Align.Center
+      - cmpStBusy:
+          Control: CanvasComponent
+          ComponentName: cmpLoadingOverlay
+          Properties:
+            Show: =locBusy
+            Visible: =locBusy
+            Message: ="Reading the lists..."
+            X: =0
+            Y: =0

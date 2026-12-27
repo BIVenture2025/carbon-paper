@@ -1,0 +1,233 @@
+product,origin,listed_as,value,route,cost_per_tonne
+Hex bolts,Malaysia,Other countries,4.801,C,325.2628
+Hex bolts,Algeria,Algeria,3.0,C,162.1786
+Hex bolts,Argentina,Argentina,2.47,C,114.1861
+Hex bolts,Australia,Australia,3.0,C,162.1786
+Hex bolts,Azerbaijan,Azerbaijan,2.14,E,188.484
+Hex bolts,Bosnia and Herzegovina,Bosnia and Herzegovina,2.81,C,144.9738
+Hex bolts,Brazil,Brazil,2.56,C,122.3358
+Hex bolts,Canada,Canada,2.48,C,115.0916
+Hex bolts,Chile,Chile,2.17,C,87.0205
+Hex bolts,China,China,6.375,C,467.7916
+Hex bolts,Colombia,Colombia,2.68,C,133.202
+Hex bolts,India,India,5.72,C,408.4801
+Hex bolts,Indonesia,Indonesia,8.23,C,635.7656
+Hex bolts,Iran,"Iran, Islamic Republic of",2.11,C,81.5874
+Hex bolts,Japan,Japan,2.8,C,144.0682
+Hex bolts,Kazakhstan,Kazakhstan,5.18,C,359.582
+Hex bolts,South Korea,"Korea, Republic of (South Korea",3.474,C,205.1003
+Hex bolts,Mexico,Mexico,2.9,C,153.1234
+Hex bolts,Myanmar,Myanmar,2.3,E,202.9723
+Hex bolts,New Zealand,New Zealand,2.82,C,145.8793
+Hex bolts,North Macedonia,North Macedonia,2.48,E,219.2717
+Hex bolts,Philippines,Philippines,1.37,E,118.7589
+Hex bolts,Russian Federation,Russian Federation,3.21,C,181.1946
+Hex bolts,Serbia,Serbia,2.44,C,111.4695
+Hex bolts,South Africa,South Africa,4.03,C,255.4472
+Hex bolts,Taiwan,Taiwan,2.707,C,135.6469
+Hex bolts,Thailand,Thailand,2.408,E,212.7519
+Hex bolts,Türkiye,Türkiye,5.43,C,382.22
+Hex bolts,Ukraine,Ukraine,3.153,C,176.0331
+Hex bolts,United Kingdom,United Kingdom,2.77,C,141.3517
+Hex bolts,United States,United States,2.58,C,124.1468
+Hex bolts,Uzbekistan,Uzbekistan,3.21,E,285.3746
+Hex bolts,Vietnam,Viet Nam,2.75,C,139.5406
+Nuts,Malaysia,Other countries,4.693,C,315.4832
+Nuts,Algeria,Algeria,3.0,C,162.1786
+Nuts,Argentina,Argentina,2.47,C,114.1861
+Nuts,Australia,Australia,3.09,C,170.3283
+Nuts,Azerbaijan,Azerbaijan,2.22,E,195.7281
+Nuts,Bosnia and Herzegovina,Bosnia and Herzegovina,3.04,C,165.8007
+Nuts,Brazil,Brazil,2.96,C,158.5566
+Nuts,Canada,Canada,2.91,C,154.029
+Nuts,Chile,Chile,2.17,C,87.0205
+Nuts,China,China,5.045,C,347.3575
+Nuts,Colombia,Colombia,2.95,C,157.651
+Nuts,India,India,5.14,C,355.9599
+Nuts,Indonesia,Indonesia,8.54,C,663.8367
+Nuts,Iran,"Iran, Islamic Republic of",2.03,C,74.3432
+Nuts,Japan,Japan,3.06,C,167.6118
+Nuts,Kazakhstan,Kazakhstan,5.18,C,359.582
+Nuts,South Korea,"Korea, Republic of (South Korea",4.104,C,262.148
+Nuts,Mexico,Mexico,3.06,C,167.6118
+Nuts,Myanmar,Myanmar,2.9,E,257.3035
+Nuts,New Zealand,New Zealand,3.02,C,163.9897
+Nuts,North Macedonia,North Macedonia,2.86,E,253.6814
+Nuts,Philippines,Philippines,1.37,E,118.7589
+Nuts,Russian Federation,Russian Federation,3.21,C,181.1946
+Nuts,Serbia,Serbia,2.44,C,111.4695
+Nuts,South Africa,South Africa,4.03,C,255.4472
+Nuts,Taiwan,Taiwan,2.707,C,135.6469
+Nuts,Thailand,Thailand,4.449,E,397.5686
+Nuts,Türkiye,Türkiye,3.79,C,233.7147
+Nuts,Ukraine,Ukraine,3.443,C,202.2932
+Nuts,United Kingdom,United Kingdom,2.98,C,160.3676
+Nuts,United States,United States,3.03,C,164.8952
+Nuts,Uzbekistan,Uzbekistan,3.21,E,285.3746
+Nuts,Vietnam,Viet Nam,2.96,C,158.5566
+Washers,Malaysia,Other countries,4.322,C,281.8884
+Washers,Algeria,Algeria,3.0,C,162.1786
+Washers,Argentina,Argentina,2.47,C,114.1861
+Washers,Australia,Australia,2.92,C,154.9345
+Washers,Azerbaijan,Azerbaijan,1.03,E,87.9713
+Washers,Bosnia and Herzegovina,Bosnia and Herzegovina,2.41,C,108.753
+Washers,Brazil,Brazil,1.88,C,60.7604
+Washers,Canada,Canada,1.74,C,48.0831
+Washers,Chile,Chile,2.18,C,87.926
+Washers,China,China,4.555,C,302.987
+Washers,Colombia,Colombia,2.21,C,90.6426
+Washers,India,India,5.14,C,355.9599
+Washers,Indonesia,Indonesia,8.54,C,663.8367
+Washers,Iran,"Iran, Islamic Republic of",2.04,C,75.2487
+Washers,Japan,Japan,2.28,C,96.9812
+Washers,Kazakhstan,Kazakhstan,5.18,C,359.582
+Washers,South Korea,"Korea, Republic of (South Korea",2.484,C,115.4538
+Washers,Mexico,Mexico,2.74,C,138.6351
+Washers,Myanmar,Myanmar,1.29,E,111.5148
+Washers,New Zealand,New Zealand,2.47,C,114.1861
+Washers,North Macedonia,North Macedonia,1.83,E,160.4129
+Washers,Philippines,Philippines,1.4,E,121.4755
+Washers,Russian Federation,Russian Federation,3.21,C,181.1946
+Washers,Serbia,Serbia,2.45,C,112.375
+Washers,South Africa,South Africa,4.03,C,255.4472
+Washers,Taiwan,Taiwan,2.707,C,135.6469
+Washers,Thailand,Thailand,2.408,E,212.7519
+Washers,Türkiye,Türkiye,3.43,C,201.116
+Washers,Ukraine,Ukraine,2.633,C,128.946
+Washers,United Kingdom,United Kingdom,2.37,C,105.1309
+Washers,United States,United States,1.83,C,56.2328
+Washers,Uzbekistan,Uzbekistan,3.21,E,285.3746
+Washers,Vietnam,Viet Nam,2.41,C,108.753
+Steel brackets,Malaysia,Other countries,4.151,C,256.2107
+Steel brackets,Algeria,Algeria,3.0,C,151.9854
+Steel brackets,Argentina,Argentina,2.68,C,123.0087
+Steel brackets,Australia,Australia,3.0,C,151.9854
+Steel brackets,Azerbaijan,Azerbaijan,0.14,E,1.3603
+Steel brackets,Bosnia and Herzegovina,Bosnia and Herzegovina,2.29,C,87.6934
+Steel brackets,Brazil,Brazil,1.73,C,36.9843
+Steel brackets,Canada,Canada,1.51,C,17.0629
+Steel brackets,Chile,Chile,2.05,C,65.961
+Steel brackets,China,China,3.076,C,158.8673
+Steel brackets,Colombia,Colombia,2.89,C,142.0246
+Steel brackets,India,India,4.91,C,324.9397
+Steel brackets,Indonesia,Indonesia,8.25,C,627.3834
+Steel brackets,Iran,"Iran, Islamic Republic of",1.94,C,56.0002
+Steel brackets,Japan,Japan,2.13,C,73.2051
+Steel brackets,Kazakhstan,Kazakhstan,5.36,C,365.6881
+Steel brackets,South Korea,"Korea, Republic of (South Korea",2.144,C,74.4728
+Steel brackets,Mexico,Mexico,2.81,C,134.7805
+Steel brackets,Myanmar,Myanmar,0.47,E,31.2425
+Steel brackets,New Zealand,New Zealand,2.43,C,100.3707
+Steel brackets,North Macedonia,North Macedonia,1.53,E,127.2276
+Steel brackets,Philippines,Philippines,0.74,E,55.6915
+Steel brackets,Russian Federation,Russian Federation,3.59,C,205.411
+Steel brackets,Serbia,Serbia,2.41,C,98.5597
+Steel brackets,South Africa,South Africa,4.22,C,262.4588
+Steel brackets,Taiwan,Taiwan,2.333,C,91.5872
+Steel brackets,Thailand,Thailand,1.98,E,167.976
+Steel brackets,Türkiye,Türkiye,2.583,C,114.2252
+Steel brackets,Ukraine,Ukraine,2.543,C,110.6031
+Steel brackets,United Kingdom,United Kingdom,2.5,C,106.7094
+Steel brackets,United States,United States,1.44,C,10.7242
+Steel brackets,Uzbekistan,Uzbekistan,3.21,E,279.355
+Steel brackets,Vietnam,Viet Nam,2.37,C,94.9376
+Steel frames,Malaysia,Other countries,5.064,C,338.8847
+Steel frames,Algeria,Algeria,3.02,C,153.7964
+Steel frames,Argentina,Argentina,3.01,C,152.8909
+Steel frames,Australia,Australia,3.2,C,170.0958
+Steel frames,Azerbaijan,Azerbaijan,1.89,E,159.8263
+Steel frames,Bosnia and Herzegovina,Bosnia and Herzegovina,2.85,C,138.4026
+Steel frames,Brazil,Brazil,2.91,C,143.8357
+Steel frames,Canada,Canada,2.91,C,143.8357
+Steel frames,Chile,Chile,2.54,C,110.3314
+Steel frames,China,China,6.035,C,426.8107
+Steel frames,Colombia,Colombia,3.58,C,204.5055
+Steel frames,India,India,5.93,C,417.3027
+Steel frames,Indonesia,Indonesia,8.25,C,627.3834
+Steel frames,Iran,"Iran, Islamic Republic of",2.55,C,111.237
+Steel frames,Japan,Japan,2.95,C,147.4578
+Steel frames,Kazakhstan,Kazakhstan,5.36,C,365.6881
+Steel frames,South Korea,"Korea, Republic of (South Korea",3.864,C,230.2223
+Steel frames,Mexico,Mexico,2.99,C,151.0798
+Steel frames,Myanmar,Myanmar,2.7,E,233.1735
+Steel frames,New Zealand,New Zealand,2.9,C,142.9302
+Steel frames,North Macedonia,North Macedonia,2.69,E,232.2679
+Steel frames,Philippines,Philippines,2.18,E,186.0864
+Steel frames,Russian Federation,Russian Federation,3.59,C,205.411
+Steel frames,Serbia,Serbia,2.48,C,104.8983
+Steel frames,South Africa,South Africa,4.22,C,262.4588
+Steel frames,Taiwan,Taiwan,2.423,C,99.7369
+Steel frames,Thailand,Thailand,4.29,E,377.1511
+Steel frames,Türkiye,Türkiye,5.52,C,380.1764
+Steel frames,Ukraine,Ukraine,3.413,C,189.3833
+Steel frames,United Kingdom,United Kingdom,3.04,C,155.6074
+Steel frames,United States,United States,2.9,C,142.9302
+Steel frames,Uzbekistan,Uzbekistan,3.01,E,261.2446
+Steel frames,Vietnam,Viet Nam,2.84,C,137.497
+Aluminium profiles,Malaysia,Malaysia,2.72,K,126.4703
+Aluminium profiles,Algeria,Algeria,1.16,L,92.8405
+Aluminium profiles,Argentina,Argentina,2.05,K,65.8004
+Aluminium profiles,Australia,Australia,2.05,K,65.8004
+Aluminium profiles,Azerbaijan,Azerbaijan,2.13,K,73.0446
+Aluminium profiles,Bahrain,Bahrain,2.22,K,81.1943
+Aluminium profiles,Bangladesh,Bangladesh,1.93,L,162.5655
+Aluminium profiles,Bolivia,Bolivia,0.71,L,52.0921
+Aluminium profiles,Bosnia and Herzegovina,Bosnia and Herzegovina,3.059,K,157.1674
+Aluminium profiles,Brazil,Brazil,2.06,K,66.706
+Aluminium profiles,Cameroon,Cameroon,2.05,K,65.8004
+Aluminium profiles,Canada,Canada,2.31,K,89.344
+Aluminium profiles,Chile,Chile,0.71,L,52.0921
+Aluminium profiles,China,China,4.881,K,322.1531
+Aluminium profiles,Colombia,Colombia,1.27,L,102.8012
+Aluminium profiles,Costa Rica,Costa Rica,1.65,L,137.211
+Aluminium profiles,Ecuador,Ecuador,2.21,L,187.9201
+Aluminium profiles,Egypt,Egypt,3.025,K,154.0886
+Aluminium profiles,El Salvador,El Salvador,2.22,L,188.8256
+Aluminium profiles,Ghana,Ghana,2.05,K,65.8004
+Aluminium profiles,Guatemala,Guatemala,2.22,L,188.8256
+Aluminium profiles,India,India,3.444,K,192.0299
+Aluminium profiles,Indonesia,Indonesia,2.07,K,67.6115
+Aluminium profiles,Iran,"Iran, Islamic Republic of",2.05,K,65.8004
+Aluminium profiles,Israel,Israel,0.86,L,65.6749
+Aluminium profiles,Japan,Japan,1.29,L,104.6123
+Aluminium profiles,Jordan,Jordan,0.71,L,52.0921
+Aluminium profiles,Kazakhstan,Kazakhstan,2.23,K,82.0998
+Aluminium profiles,Kenya,Kenya,1.04,L,81.9743
+Aluminium profiles,South Korea,"Korea, Republic of (South Korea",1.5,L,123.6282
+Aluminium profiles,Kuwait,Kuwait,0.87,L,66.5804
+Aluminium profiles,Mexico,Mexico,1.42,L,116.384
+Aluminium profiles,Montenegro,Montenegro,2.29,K,87.5329
+Aluminium profiles,Morocco,Morocco,0.75,L,55.7142
+Aluminium profiles,Mozambique,Mozambique,4.161,K,256.9557
+Aluminium profiles,New Zealand,New Zealand,2.05,K,65.8004
+Aluminium profiles,Nicaragua,Nicaragua,0.71,L,52.0921
+Aluminium profiles,Nigeria,Nigeria,1.34,L,109.1399
+Aluminium profiles,Oman,Oman,2.05,K,65.8004
+Aluminium profiles,Pakistan,Pakistan,1.53,L,126.3447
+Aluminium profiles,Peru,Peru,2.08,L,176.1483
+Aluminium profiles,Philippines,Philippines,0.73,L,53.9031
+Aluminium profiles,Qatar,Qatar,2.05,K,65.8004
+Aluminium profiles,Russian Federation,Russian Federation,2.51,K,107.4544
+Aluminium profiles,Saudi Arabia,Saudi Arabia,2.05,K,65.8004
+Aluminium profiles,Serbia,Serbia,2.27,L,193.3532
+Aluminium profiles,Singapore,Singapore,2.02,L,170.7152
+Aluminium profiles,South Africa,South Africa,2.23,K,82.0998
+Aluminium profiles,Sri Lanka,Sri Lanka,1.29,L,104.6123
+Aluminium profiles,Syria,Syria,0.73,L,53.9031
+Aluminium profiles,Taiwan,Taiwan,0.71,L,52.0921
+Aluminium profiles,Tajikistan,Tajikistan,2.05,K,65.8004
+Aluminium profiles,Tanzania,"Tanzania, United Republic of",0.84,L,63.8639
+Aluminium profiles,Thailand,Thailand,1.29,L,104.6123
+Aluminium profiles,Tunisia,Tunisia,1.0,L,78.3522
+Aluminium profiles,Türkiye,Türkiye,3.741,K,218.9239
+Aluminium profiles,Uganda,Uganda,0.75,L,55.7142
+Aluminium profiles,Ukraine,Ukraine,0.73,L,53.9031
+Aluminium profiles,United Arab Emirates,United Arab Emirates,2.22,K,81.1943
+Aluminium profiles,United Kingdom,United Kingdom,2.17,K,76.6667
+Aluminium profiles,United States,United States,2.278,K,86.4463
+Aluminium profiles,Uruguay,Uruguay,2.66,L,228.6685
+Aluminium profiles,Uzbekistan,Uzbekistan,1.3,L,105.5178
+Aluminium profiles,Venezuela,Venezuela,2.05,K,65.8004
+Aluminium profiles,Vietnam,Viet Nam,2.04,L,172.5263
+Aluminium profiles,Zambia,Zambia,0.83,L,62.9583
+Aluminium profiles,Zimbabwe,Zimbabwe,0.72,L,52.9976

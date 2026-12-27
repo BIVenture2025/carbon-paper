@@ -1,0 +1,24 @@
+/// One value from the settings table. @param settingName the name as stored.
+function 'Local.Setting' =
+		( settingName : STRING ) =>
+			LOOKUPVALUE ( Setting[Value], Setting[Setting], settingName )
+	lineageTag: 6a7586c6-2bd4-5a2c-bdee-ee6c7f5baa3b
+
+/// An amount in euros as words. @param amount the number.
+function 'Local.Euro' =
+		( amount : DOUBLE ) =>
+			FORMAT ( amount, "€#,0" )
+	lineageTag: 86129877-97bb-537d-9937-81cbd3eefbb3
+
+/// Letters with one answer. @param answerCode the answer as stored.
+function 'Local.LettersWith' =
+		( answerCode : STRING ) =>
+			CALCULATE ( COUNTROWS ( Letter ), KEEPFILTERS ( Letter[Answer Code] = answerCode ) ) + 0
+	lineageTag: b118a135-730d-56ec-ad6d-5fca85fdca8d
+
+/// Cost of one tonne from Malaysia with the EU's number, for the picked product.
+function 'Local.HomeCost' =
+		( ) =>
+			CALCULATE ( SUM ( 'Origin Cost'[Cost Per Tonne] ), 'Origin Cost'[Origin] = "Malaysia" )
+	lineageTag: f93805ef-7b06-5856-afbb-6f426ec07750
+

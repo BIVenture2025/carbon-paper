@@ -1,0 +1,64 @@
+/// What one tonne would cost with the EU's number, by product and origin. Real EU values, real price.
+table 'Origin Cost'
+	lineageTag: 7732eb7d-a16f-50d9-bc46-f1d625c8ed19
+
+	column 'Product Name'
+		dataType: string
+		isHidden
+		lineageTag: 0eb123b9-5c61-52b5-b159-a505120ba156
+		summarizeBy: none
+		sourceColumn: product
+
+		annotation SummarizationSetBy = Automatic
+
+	column Origin
+		dataType: string
+		lineageTag: 7e7a03c2-6a49-58ab-ba7f-519981a1e08e
+		summarizeBy: none
+		sourceColumn: origin
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Listed As'
+		dataType: string
+		isHidden
+		lineageTag: fd4b2fa0-1e7b-51c0-bd38-85ddeca81291
+		summarizeBy: none
+		sourceColumn: listed_as
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'EU Number'
+		dataType: double
+		isHidden
+		formatString: 0.000
+		lineageTag: 7034d39b-cb6d-5230-9fab-9e216160ad1d
+		summarizeBy: none
+		sourceColumn: value
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Per Tonne'
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 92b8feb8-1149-56fc-b941-ef5b72dfc08b
+		summarizeBy: none
+		sourceColumn: cost_per_tonne
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Origin Cost' = m
+		mode: import
+		source =
+				let
+				    Packed = Text.Combine({
+				        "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"}),
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"product", type text}, {"origin", type text}, {"listed_as", type text}, {"value", type number}, {"cost_per_tonne", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

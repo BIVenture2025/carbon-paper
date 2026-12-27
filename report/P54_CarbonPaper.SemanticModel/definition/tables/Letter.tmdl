@@ -1,0 +1,89 @@
+/// One row for each letter a mill can send. Mills and letters are made up.
+table Letter
+	lineageTag: 732ae580-389e-590d-a5a2-5ade309bb0dc
+
+	column 'Letter Code'
+		isKey
+		dataType: string
+		isHidden
+		lineageTag: 5301d2a9-247d-5834-9ce3-aa8449f25a94
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mill
+		dataType: string
+		lineageTag: 18c94915-16b2-5c4f-b708-8ca936a57258
+		summarizeBy: none
+		sourceColumn: mill
+
+		annotation SummarizationSetBy = Automatic
+
+	column Material
+		dataType: string
+		lineageTag: d74ee3d0-bf43-5b8d-975a-5ad88cbd67af
+		summarizeBy: none
+		sourceColumn: material
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'How it is made'
+		dataType: string
+		lineageTag: 826a1abb-e5d9-5aa5-91ad-cd02e1026d08
+		summarizeBy: none
+		sourceColumn: how_made
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Answer Code'
+		dataType: string
+		isHidden
+		lineageTag: 0f438b54-924c-5737-a9f8-05f318d80788
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Letter Year'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 12da4161-b3b7-5f0e-b296-b4ca5e0aee1c
+		summarizeBy: none
+		sourceColumn: letter_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Letter
+		dataType: string
+		lineageTag: 464331db-3a38-56ea-97fd-1fec49be20f8
+		summarizeBy: none
+		sourceColumn: Letter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Answer
+		dataType: string
+		lineageTag: 7d830654-3814-58fc-a69f-47d0eee26e44
+		summarizeBy: none
+		sourceColumn: Answer
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Letter = m
+		mode: import
+		source =
+				let
+				    Packed = Text.Combine({
+				        "H4sIAAAAAAAC/4XQTW6DMBAF4H1O4QNMEJhAu00pURcVjUKrLpGBqbBq42hs9+f2NbSRkihRtx598/ymMz2ClkqBFg5JCgWD+Wy0CM/WCectKHRh0nyjIMCvPXYO+2b0ukVaFNtlApUhN8w7XiUhI9PDnRLWsTdPo+gQ1kVRbp/Le+Axz4FHPJsgh538QDqFdUdifwXGUTrD9CixdoiK2QHRnYVWT1UJcUhLJ7OCB0Gt8fSP2pWbl/o3cBVsMgdml3C4gzSjvZbKJ5gfVTxjp0X/WGh4O7kbeBTvaGWPrNaowvlhrbyWo/SatWFb+PdGknVLJzUycZgd9iRRni1+AJBSiW3bAQAA"}),
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"code", type text}, {"mill", type text}, {"material", type text}, {"how_made", type text}, {"status", type text}, {"letter_year", Int64.Type}}, "en-US"),
+				    Add1 = Table.AddColumn(Typed, "Letter", each [mill] & ", " & Text.Lower([material]), type text),
+				    Add2 = Table.AddColumn(Add1, "Answer", each if [status] = "ACCEPTED" then "Accepted" else if [status] = "REFUSED" then "Sent back" else if [status] = "NONE" then "No letter" else "Being checked", type text)
+				in
+				    Add2
+
+	annotation PBI_ResultType = Table
+

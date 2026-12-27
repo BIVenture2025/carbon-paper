@@ -1,0 +1,5 @@
+{"site": "https://YOUR-TENANT.sharepoint.com/sites/FactoryFloor",
+ "lists": {
+  "Carbon Products": {"source": "products.csv", "columns": {"CustomsCode": "Text", "Material": "Text", "MaterialCode": "Text", "EUNumber": "Number", "EURoute": "Text", "EUListedAs": "Text", "EUBenchmark": "Number", "ProcessBenchmark": "Number", "MaterialPerTonne": "Number", "OwnMaking": "Number", "RecordSource": "Text"}, "index": []},
+  "Carbon Papers": {"source": "papers.csv", "columns": {"Mill": "Text", "Material": "Text", "HowMade": "Text", "Route": "Text", "MaterialBenchmark": "Number", "ExpectedNumber": "Number", "MillNumber": "Number", "Verifier": "Text", "LetterYear": "Number", "PaperStatus": "Text", "SentBy": "Text", "SentAt": "DateTime", "AnsweredAt": "DateTime", "AnsweredBy": "Text", "AnswerNote": "Note", "RecordSource": "Text"}, "index": ["PaperStatus"]},
+  "Carbon Shipments": {"source": "shipments.csv", "columns": {"ShipDate": "DateOnly", "Buyer": "Text", "Product": "Text", "PaperId": "Text", "Tonnes": "Number", "EUPrice": "Number", "RecordSource": "Text"}, "index": ["PaperId", "Buyer"]}}}

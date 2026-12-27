@@ -1,0 +1,24 @@
+/// The seven made-up buyers.
+table Buyer
+	lineageTag: bd422934-afeb-5977-ae8a-2f9d00320371
+
+	column Buyer
+		isKey
+		dataType: string
+		lineageTag: 966422d8-be20-5023-9ba3-054ba66410e9
+		summarizeBy: none
+		sourceColumn: Buyer
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Buyer = m
+		mode: import
+		source =
+				let
+				    Rows = {{"Hamburg buyer"},{"Rotterdam buyer"},{"Gdansk buyer"},{"Lyon buyer"},{"Genoa buyer"},{"Bilbao buyer"},{"Aarhus buyer"}},
+				    Result = #table(type table [Buyer = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,123 @@
+/// One row for each made-up shipment, priced by the Fabric notebook.
+table Shipment
+	lineageTag: e65e9455-371d-5e71-a771-6a286ccf2417
+
+	column Shipment
+		isKey
+		dataType: string
+		lineageTag: b4c2556e-fea1-55bf-b244-2a68c0bc5f07
+		summarizeBy: none
+		sourceColumn: shipment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Shipped
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: 88885174-414b-5f6e-80cd-3cf849b71c92
+		summarizeBy: none
+		sourceColumn: ship_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Buyer Name'
+		dataType: string
+		isHidden
+		lineageTag: bd4ffdf4-31ad-5f4c-8143-bfb0faf46034
+		summarizeBy: none
+		sourceColumn: buyer
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Name'
+		dataType: string
+		isHidden
+		lineageTag: 3bdf79fc-dd31-547d-a16d-7ec230f9bc24
+		summarizeBy: none
+		sourceColumn: product
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Letter Code'
+		dataType: string
+		isHidden
+		lineageTag: 39c91449-dccb-5c9a-82da-8f9cc7a7418e
+		summarizeBy: none
+		sourceColumn: letter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tonnes
+		dataType: double
+		isHidden
+		formatString: #,0.0
+		lineageTag: 1ea2de65-8c0b-5c93-a3c5-67e42c77122d
+		summarizeBy: none
+		sourceColumn: tonnes
+
+		annotation SummarizationSetBy = Automatic
+
+	column Price
+		dataType: double
+		isHidden
+		formatString: 0.00
+		lineageTag: 947176f7-cf8c-56c8-8671-f5abe69752eb
+		summarizeBy: none
+		sourceColumn: price
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Buyer Pays'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9c44eea0-ad5f-573f-9e19-7c222f49abff
+		summarizeBy: none
+		sourceColumn: buyer_pays
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost No Letter'
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 79c610b8-0ef2-544b-a2a5-1511abe24b37
+		summarizeBy: none
+		sourceColumn: cost_eu_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost Today'
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 6ef6d7b0-4aca-5f73-a7ff-80de1dc39e02
+		summarizeBy: none
+		sourceColumn: cost_today
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cost All Letters'
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: a547b53d-a0f0-5d54-b6f3-680832258658
+		summarizeBy: none
+		sourceColumn: cost_all_letters
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Shipment = m
+		mode: import
+		source =
+				let
+				    Packed = Text.Combine({
+				        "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"}),
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"shipment", type text}, {"ship_date", type date}, {"buyer", type text}, {"product", type text}, {"letter", type text}, {"tonnes", type number}, {"price", type number}, {"buyer_pays", Int64.Type}, {"cost_eu_number", type number}, {"cost_today", type number}, {"cost_all_letters", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,600 @@
+Screens:
+  scrOne:
+    Properties:
+      Fill: =nfColor.Surface
+      OnVisible: |-
+        =UpdateContext({ locBusy: false, locToast: false, locMsg: "" });
+        If(gblFresh, Reset(txtOnNumber); Reset(txtOnWho); Reset(addOnLetter); Set(gblYear, 0); Set(gblFresh, false))
+    Children:
+      - cntOneRoot:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            LayoutDirection: =LayoutDirection.Vertical
+            LayoutGap: =0
+            DropShadow: =DropShadow.None
+            LayoutAlignItems: =LayoutAlignItems.Center
+            Width: =Parent.Width
+            Height: =Parent.Height
+            Fill: =nfColor.Surface
+          Children:
+            - cntOneBody:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =nfSpace.Md
+                  DropShadow: =DropShadow.None
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  FillPortions: =1
+                  Width: =Min(Parent.Width, 1040)
+                  Height: =Parent.Height
+                  LayoutMinHeight: =0
+                  LayoutOverflowY: =LayoutOverflow.Scroll
+                  PaddingTop: =nfSpace.Xl
+                  PaddingBottom: =nfSpace.Xl
+                  PaddingLeft: =nfSpace.Xl
+                  PaddingRight: =nfSpace.Xl
+                Children:
+                  - cntOnHead:
+                      Control: GroupContainer@1.5.0
+                      Variant: AutoLayout
+                      Properties:
+                        LayoutDirection: =LayoutDirection.Horizontal
+                        LayoutGap: =nfSpace.Md
+                        DropShadow: =DropShadow.None
+                        Height: =88
+                        LayoutMinHeight: =88
+                        FillPortions: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        LayoutAlignItems: =LayoutAlignItems.Center
+                      Children:
+                        - btnOnBack:
+                            Control: Classic/Button@2.2.0
+                            Properties:
+                              Text: ="‹ Back"
+                              OnSelect: =Navigate(scrPick, ScreenTransition.None)
+                              Height: =88
+                              Size: =22.5
+                              Font: =Font.'Segoe UI'
+                              FontWeight: =FontWeight.Semibold
+                              Fill: =nfColor.Transparent
+                              HoverFill: =nfColor.PrimarySoft
+                              PressedFill: =nfColor.PrimarySoft
+                              Color: =nfColor.TextBody
+                              HoverColor: =nfColor.TextBody
+                              PressedColor: =nfColor.TextBody
+                              BorderColor: =nfColor.Transparent
+                              HoverBorderColor: =nfColor.Primary
+                              PressedBorderColor: =nfColor.Primary
+                              BorderThickness: =2
+                              BorderStyle: =BorderStyle.Solid
+                              FocusedBorderColor: =nfColor.TextStrong
+                              FocusedBorderThickness: =4
+                              DisabledFill: =nfColor.SurfaceAlt
+                              DisabledColor: =nfColor.TextMuted
+                              DisabledBorderColor: =nfColor.SurfaceAlt
+                              AlignInContainer: =AlignInContainer.Stretch
+                              LayoutMinHeight: =88
+                              LayoutMinWidth: =0
+                              FillPortions: =0
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              Width: =220
+                              Align: =Align.Left
+                              PaddingLeft: =0
+                        - txtOnNo:
+                            Control: ModernText@1.0.0
+                            Properties:
+                              Text: =gblS.Title & ", " & Text(gblS.ShipDate, "d mmm yyyy", "en-US")
+                              Size: =28
+                              Color: =nfColor.TextMuted
+                              Wrap: =true
+                              AccessibleLabel: =gblS.Title & ", " & Text(gblS.ShipDate, "d mmm yyyy", "en-US")
+                              AutoHeight: =true
+                              AlignInContainer: =AlignInContainer.Center
+                              PaddingTop: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              PaddingRight: =0
+                              Align: =Align.Right
+                              FillPortions: =1
+                  - txtOnTitle:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: =gblS.Product & ", " & Text(gblS.Tonnes, "0.0") & " t"
+                        Size: =52
+                        Color: =nfColor.TextStrong
+                        Wrap: =true
+                        AccessibleLabel: =gblS.Product & ", " & Text(gblS.Tonnes, "0.0") & " t"
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        FontWeight: =FontWeight.Bold
+                  - txtOnBuyer:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: ="To the " & gblS.Buyer & If(gblS.Pays, "", ". Under 50 tonnes this year, so it pays nothing")
+                        Size: =28
+                        Color: =nfColor.TextMuted
+                        Wrap: =true
+                        AccessibleLabel: ="To the " & gblS.Buyer & If(gblS.Pays, "", ". Under 50 tonnes this year, so it pays nothing")
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                  - cntOnCosts:
+                      Control: GroupContainer@1.5.0
+                      Variant: AutoLayout
+                      Properties:
+                        LayoutDirection: =LayoutDirection.Horizontal
+                        LayoutGap: =nfSpace.Md
+                        DropShadow: =DropShadow.None
+                        Height: =236
+                        LayoutMinHeight: =236
+                        FillPortions: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        LayoutAlignItems: =LayoutAlignItems.Center
+                      Children:
+                        - cntOnEU:
+                            Control: GroupContainer@1.5.0
+                            Variant: AutoLayout
+                            Properties:
+                              LayoutDirection: =LayoutDirection.Vertical
+                              LayoutGap: =nfSpace.Xs
+                              DropShadow: =DropShadow.None
+                              LayoutAlignItems: =LayoutAlignItems.Stretch
+                              FillPortions: =1
+                              LayoutMinHeight: =0
+                              AlignInContainer: =AlignInContainer.Stretch
+                              Height: =Parent.Height
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              PaddingTop: =nfSpace.Lg
+                              PaddingBottom: =nfSpace.Lg
+                              PaddingLeft: =nfSpace.Lg
+                              PaddingRight: =nfSpace.Lg
+                              Fill: =nfColor.Canvas
+                            Children:
+                              - txtOnEUCap:
+                                  Control: ModernText@1.0.0
+                                  Properties:
+                                    Text: ="EU's number"
+                                    Size: =28
+                                    Color: =nfColor.TextMuted
+                                    Wrap: =true
+                                    AccessibleLabel: ="EU's number"
+                                    AutoHeight: =true
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    PaddingTop: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                              - txtOnEU:
+                                  Control: ModernText@1.0.0
+                                  Properties:
+                                    Text: =cpEuro(gblS.EUCost)
+                                    Size: =54
+                                    Color: =nfColor.TextStrong
+                                    Wrap: =true
+                                    AccessibleLabel: =cpEuro(gblS.EUCost)
+                                    AutoHeight: =true
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    PaddingTop: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    FontWeight: =FontWeight.Bold
+                              - txtOnEUNo:
+                                  Control: ModernText@1.0.0
+                                  Properties:
+                                    Text: =Text(gblP.EUNumber, "0.000") & " t per tonne"
+                                    Size: =28
+                                    Color: =nfColor.TextMuted
+                                    Wrap: =true
+                                    AccessibleLabel: =Text(gblP.EUNumber, "0.000") & " t per tonne"
+                                    AutoHeight: =true
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    PaddingTop: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                        - cntOnMine:
+                            Control: GroupContainer@1.5.0
+                            Variant: AutoLayout
+                            Properties:
+                              LayoutDirection: =LayoutDirection.Vertical
+                              LayoutGap: =nfSpace.Xs
+                              DropShadow: =DropShadow.None
+                              LayoutAlignItems: =LayoutAlignItems.Stretch
+                              FillPortions: =1
+                              LayoutMinHeight: =0
+                              AlignInContainer: =AlignInContainer.Stretch
+                              Height: =Parent.Height
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              PaddingTop: =nfSpace.Lg
+                              PaddingBottom: =nfSpace.Lg
+                              PaddingLeft: =nfSpace.Lg
+                              PaddingRight: =nfSpace.Lg
+                              Fill: =nfColor.Canvas
+                            Children:
+                              - txtOnMineCap:
+                                  Control: ModernText@1.0.0
+                                  Properties:
+                                    Text: ="Mill's number"
+                                    Size: =28
+                                    Color: =nfColor.TextMuted
+                                    Wrap: =true
+                                    AccessibleLabel: ="Mill's number"
+                                    AutoHeight: =true
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    PaddingTop: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                              - txtOnMine:
+                                  Control: ModernText@1.0.0
+                                  Properties:
+                                    Text: =If(!gblS.Pays, cpEuro(0), !(gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"), cpEuro(gblS.Tonnes * gblS.EUPrice * cpOwn(gblP.OwnMaking, gblP.MaterialPerTonne, gblL.MillNumber, gblP.ProcessBenchmark, gblL.MaterialBenchmark)), And(!IsBlank(txtOnNumber.Text), !IsError(Value(txtOnNumber.Text)), Value(txtOnNumber.Text) > 0, Value(txtOnNumber.Text) < 10), cpEuro(gblS.Tonnes * gblS.EUPrice * cpOwn(gblP.OwnMaking, gblP.MaterialPerTonne, Value(txtOnNumber.Text), gblP.ProcessBenchmark, gblL.MaterialBenchmark)), "?")
+                                    Size: =54
+                                    Color: =nfColor.PrimaryText
+                                    Wrap: =true
+                                    AccessibleLabel: =If(!gblS.Pays, cpEuro(0), !(gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"), cpEuro(gblS.Tonnes * gblS.EUPrice * cpOwn(gblP.OwnMaking, gblP.MaterialPerTonne, gblL.MillNumber, gblP.ProcessBenchmark, gblL.MaterialBenchmark)), And(!IsBlank(txtOnNumber.Text), !IsError(Value(txtOnNumber.Text)), Value(txtOnNumber.Text) > 0, Value(txtOnNumber.Text) < 10), cpEuro(gblS.Tonnes * gblS.EUPrice * cpOwn(gblP.OwnMaking, gblP.MaterialPerTonne, Value(txtOnNumber.Text), gblP.ProcessBenchmark, gblL.MaterialBenchmark)), "?")
+                                    AutoHeight: =true
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    PaddingTop: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    FontWeight: =FontWeight.Bold
+                              - txtOnMineNo:
+                                  Control: ModernText@1.0.0
+                                  Properties:
+                                    Text: =If(!(gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"), cpWord(gblL.PaperStatus), And(!IsBlank(txtOnNumber.Text), !IsError(Value(txtOnNumber.Text)), Value(txtOnNumber.Text) > 0, Value(txtOnNumber.Text) < 10), "If a person accepts it", "Type it below")
+                                    Size: =28
+                                    Color: =nfColor.TextMuted
+                                    Wrap: =true
+                                    AccessibleLabel: =If(!(gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"), cpWord(gblL.PaperStatus), And(!IsBlank(txtOnNumber.Text), !IsError(Value(txtOnNumber.Text)), Value(txtOnNumber.Text) > 0, Value(txtOnNumber.Text) < 10), "If a person accepts it", "Type it below")
+                                    AutoHeight: =true
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    PaddingTop: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                  - txtOnMill:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: =gblL.Material & " from " & gblL.Mill & ", " & Lower(gblL.HowMade)
+                        Size: =34
+                        Color: =nfColor.TextStrong
+                        Wrap: =true
+                        AccessibleLabel: =gblL.Material & " from " & gblL.Mill & ", " & Lower(gblL.HowMade)
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        FontWeight: =FontWeight.Semibold
+                  - txtOnCovers:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: ="One letter covers " & gblL.Ships & " shipments and could cut " & cpEuro(gblL.Saves) & "."
+                        Size: =28
+                        Color: =nfColor.TextMuted
+                        Wrap: =true
+                        AccessibleLabel: ="One letter covers " & gblL.Ships & " shipments and could cut " & cpEuro(gblL.Saves) & "."
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                  - txtOnNumber:
+                      Control: ModernTextInput@1.1.3
+                      Properties:
+                        Placeholder: ="Mill's number, tonnes of CO2 per tonne"
+                        AccessibleLabel: ="Mill's number, tonnes of CO2 per tonne"
+                        Appearance: =Appearance.Outline
+                        Height: =96
+                        LayoutMinHeight: =96
+                        FillPortions: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Visible: =gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"
+                        Size: =nfType.Input
+                  - txtOnWho:
+                      Control: ModernTextInput@1.1.3
+                      Properties:
+                        Placeholder: ="Who checked it (approved verifier)"
+                        AccessibleLabel: ="Who checked it (approved verifier)"
+                        Appearance: =Appearance.Outline
+                        Height: =96
+                        LayoutMinHeight: =96
+                        FillPortions: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Visible: =gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"
+                        Size: =nfType.Input
+                  - txtOnYearCap:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: ="Year on the letter"
+                        Size: =28
+                        Color: =nfColor.TextMuted
+                        Wrap: =true
+                        AccessibleLabel: ="Year on the letter"
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        Visible: =gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"
+                  - cntOnYear:
+                      Control: GroupContainer@1.5.0
+                      Variant: AutoLayout
+                      Properties:
+                        LayoutDirection: =LayoutDirection.Horizontal
+                        LayoutGap: =nfSpace.Sm
+                        DropShadow: =DropShadow.None
+                        Height: =92
+                        LayoutMinHeight: =92
+                        FillPortions: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        LayoutAlignItems: =LayoutAlignItems.Center
+                        Visible: =gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"
+                      Children:
+                        - btnOnYear2024:
+                            Control: Classic/Button@2.2.0
+                            Properties:
+                              Text: ="2024"
+                              OnSelect: =Set(gblYear, 2024)
+                              Height: =92
+                              Size: =24
+                              Font: =Font.'Segoe UI'
+                              FontWeight: =FontWeight.Semibold
+                              Fill: =If(gblYear = 2024, nfColor.PrimarySoft, nfColor.Canvas)
+                              HoverFill: =nfColor.PrimarySoft
+                              PressedFill: =nfColor.PrimarySoft
+                              Color: =nfColor.TextStrong
+                              HoverColor: =nfColor.TextStrong
+                              PressedColor: =nfColor.TextStrong
+                              BorderColor: =If(gblYear = 2024, nfColor.Primary, nfColor.Divider)
+                              HoverBorderColor: =nfColor.Primary
+                              PressedBorderColor: =nfColor.Primary
+                              BorderThickness: =If(gblYear = 4048, 2, 1) * 2
+                              BorderStyle: =BorderStyle.Solid
+                              FocusedBorderColor: =nfColor.TextStrong
+                              FocusedBorderThickness: =4
+                              DisabledFill: =nfColor.SurfaceAlt
+                              DisabledColor: =nfColor.TextMuted
+                              DisabledBorderColor: =nfColor.SurfaceAlt
+                              AlignInContainer: =AlignInContainer.Stretch
+                              LayoutMinHeight: =92
+                              LayoutMinWidth: =0
+                              FillPortions: =0
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              Width: =(Parent.Width - 2 * nfSpace.Sm) / 3
+                        - btnOnYear2025:
+                            Control: Classic/Button@2.2.0
+                            Properties:
+                              Text: ="2025"
+                              OnSelect: =Set(gblYear, 2025)
+                              Height: =92
+                              Size: =24
+                              Font: =Font.'Segoe UI'
+                              FontWeight: =FontWeight.Semibold
+                              Fill: =If(gblYear = 2025, nfColor.PrimarySoft, nfColor.Canvas)
+                              HoverFill: =nfColor.PrimarySoft
+                              PressedFill: =nfColor.PrimarySoft
+                              Color: =nfColor.TextStrong
+                              HoverColor: =nfColor.TextStrong
+                              PressedColor: =nfColor.TextStrong
+                              BorderColor: =If(gblYear = 2025, nfColor.Primary, nfColor.Divider)
+                              HoverBorderColor: =nfColor.Primary
+                              PressedBorderColor: =nfColor.Primary
+                              BorderThickness: =If(gblYear = 4050, 2, 1) * 2
+                              BorderStyle: =BorderStyle.Solid
+                              FocusedBorderColor: =nfColor.TextStrong
+                              FocusedBorderThickness: =4
+                              DisabledFill: =nfColor.SurfaceAlt
+                              DisabledColor: =nfColor.TextMuted
+                              DisabledBorderColor: =nfColor.SurfaceAlt
+                              AlignInContainer: =AlignInContainer.Stretch
+                              LayoutMinHeight: =92
+                              LayoutMinWidth: =0
+                              FillPortions: =0
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              Width: =(Parent.Width - 2 * nfSpace.Sm) / 3
+                        - btnOnYear2026:
+                            Control: Classic/Button@2.2.0
+                            Properties:
+                              Text: ="2026"
+                              OnSelect: =Set(gblYear, 2026)
+                              Height: =92
+                              Size: =24
+                              Font: =Font.'Segoe UI'
+                              FontWeight: =FontWeight.Semibold
+                              Fill: =If(gblYear = 2026, nfColor.PrimarySoft, nfColor.Canvas)
+                              HoverFill: =nfColor.PrimarySoft
+                              PressedFill: =nfColor.PrimarySoft
+                              Color: =nfColor.TextStrong
+                              HoverColor: =nfColor.TextStrong
+                              PressedColor: =nfColor.TextStrong
+                              BorderColor: =If(gblYear = 2026, nfColor.Primary, nfColor.Divider)
+                              HoverBorderColor: =nfColor.Primary
+                              PressedBorderColor: =nfColor.Primary
+                              BorderThickness: =If(gblYear = 4052, 2, 1) * 2
+                              BorderStyle: =BorderStyle.Solid
+                              FocusedBorderColor: =nfColor.TextStrong
+                              FocusedBorderThickness: =4
+                              DisabledFill: =nfColor.SurfaceAlt
+                              DisabledColor: =nfColor.TextMuted
+                              DisabledBorderColor: =nfColor.SurfaceAlt
+                              AlignInContainer: =AlignInContainer.Stretch
+                              LayoutMinHeight: =92
+                              LayoutMinWidth: =0
+                              FillPortions: =0
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              Width: =(Parent.Width - 2 * nfSpace.Sm) / 3
+                  - imgOnLetter:
+                      Control: Image@2.2.3
+                      Properties:
+                        Image: =If(IsBlank(addOnLetter.Media), First(gblL.Attachments).Value, addOnLetter.Media)
+                        Height: =440
+                        LayoutMinHeight: =440
+                        FillPortions: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        AccessibleLabel: ="The letter"
+                        ImagePosition: =ImagePosition.Fit
+                        Fill: =nfColor.SurfaceAlt
+                        Visible: =Or(!IsBlank(addOnLetter.Media), !IsEmpty(gblL.Attachments))
+                        TabIndex: =-1
+                        RadiusTopLeft: =nfRadius.Lg
+                        RadiusTopRight: =nfRadius.Lg
+                        RadiusBottomLeft: =nfRadius.Lg
+                        RadiusBottomRight: =nfRadius.Lg
+                  - addOnLetter:
+                      Control: AddMedia
+                      Properties:
+                        Text: ="Take a photo of the letter"
+                        ChangePictureText: ="Take again"
+                        UseMobileCamera: =true
+                        AccessibleLabel: ="Take a photo of the letter"
+                        Height: =104
+                        LayoutMinHeight: =104
+                        FillPortions: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Size: =25.5
+                        Font: =Font.'Segoe UI'
+                        FontWeight: =FontWeight.Semibold
+                        Fill: =nfColor.Canvas
+                        HoverFill: =nfColor.PrimarySoft
+                        PressedFill: =nfColor.PrimarySoft
+                        Color: =nfColor.PrimaryText
+                        HoverColor: =nfColor.PrimaryText
+                        PressedColor: =nfColor.PrimaryText
+                        BorderColor: =nfColor.Primary
+                        HoverBorderColor: =nfColor.Primary
+                        PressedBorderColor: =nfColor.Primary
+                        BorderStyle: =BorderStyle.Solid
+                        BorderThickness: =2
+                        FocusedBorderThickness: =4
+                        FocusedBorderColor: =nfColor.TextStrong
+                        Visible: =gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"
+                  - btnOnSend:
+                      Control: Classic/Button@2.2.0
+                      Properties:
+                        Text: =If(Or(!IsBlank(addOnLetter.Media), !IsEmpty(gblL.Attachments)), "Send it to be checked", "Send it without the letter")
+                        OnSelect: |-
+                          =UpdateContext({ locBusy: true });
+                          IfError(
+                              Patch('Carbon Papers', LookUp('Carbon Papers', ID = gblL.ID), { MillNumber: Value(txtOnNumber.Text), Verifier: txtOnWho.Text, LetterYear: gblYear, SentBy: User().FullName, SentAt: Now() });
+                              If(!IsBlank(addOnLetter.Media), Patch('Carbon Papers', LookUp('Carbon Papers', ID = gblL.ID), { Attachments: Table({ Id: "", DisplayName: "letter.jpg", Value: imgOnLetter.Image, AbsoluteUri: imgOnLetter.Image }) }));
+                              Patch('Carbon Papers', LookUp('Carbon Papers', ID = gblL.ID), { PaperStatus: "WAITING" });
+                              Set(gblSentNo, txtOnNumber.Text);
+                              UpdateContext({ locBusy: false });
+                              Navigate(scrSent, ScreenTransition.None),
+                              UpdateContext({ locBusy: false, locToast: true, locMsg: "Not sent. Check your signal and try again." })
+                          )
+                        Height: =116
+                        Size: =27
+                        Font: =Font.'Segoe UI'
+                        FontWeight: =FontWeight.Semibold
+                        Fill: =nfColor.Primary
+                        HoverFill: =nfColor.PrimaryHover
+                        PressedFill: =nfColor.PrimaryHover
+                        Color: =nfColor.TextOnPrimary
+                        HoverColor: =nfColor.TextOnPrimary
+                        PressedColor: =nfColor.TextOnPrimary
+                        BorderColor: =nfColor.Primary
+                        HoverBorderColor: =nfColor.Primary
+                        PressedBorderColor: =nfColor.Primary
+                        BorderThickness: =2
+                        BorderStyle: =BorderStyle.Solid
+                        FocusedBorderColor: =nfColor.TextStrong
+                        FocusedBorderThickness: =4
+                        DisabledFill: =nfColor.SurfaceAlt
+                        DisabledColor: =nfColor.TextMuted
+                        DisabledBorderColor: =nfColor.SurfaceAlt
+                        AlignInContainer: =AlignInContainer.Stretch
+                        LayoutMinHeight: =116
+                        LayoutMinWidth: =0
+                        FillPortions: =0
+                        RadiusTopLeft: =nfRadius.Lg
+                        RadiusTopRight: =nfRadius.Lg
+                        RadiusBottomLeft: =nfRadius.Lg
+                        RadiusBottomRight: =nfRadius.Lg
+                        Visible: =gblL.PaperStatus = "NONE" || gblL.PaperStatus = "REFUSED"
+                        DisplayMode: =If(locBusy || !(And(!IsBlank(txtOnNumber.Text), !IsError(Value(txtOnNumber.Text)), Value(txtOnNumber.Text) > 0, Value(txtOnNumber.Text) < 10)) || IsBlank(txtOnWho.Text) || gblYear = 0, DisplayMode.Disabled, DisplayMode.Edit)
+                  - txtOnState:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: |-
+                          =Switch(gblL.PaperStatus, "ACCEPTED", "Accepted: " & Text(gblL.MillNumber, "0.00") & " t per tonne, " & gblL.Verifier & ".", "REFUSED", "Sent back. " & gblL.AnswerNote, "NONE", "", "A person is checking the letter.")
+                        Size: =30
+                        Color: =nfColor.TextStrong
+                        Wrap: =true
+                        AccessibleLabel: |-
+                          =Switch(gblL.PaperStatus, "ACCEPTED", "Accepted: " & Text(gblL.MillNumber, "0.00") & " t per tonne, " & gblL.Verifier & ".", "REFUSED", "Sent back. " & gblL.AnswerNote, "NONE", "", "A person is checking the letter.")
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        Visible: =gblL.PaperStatus <> "NONE"
+      - cmpOnToast:
+          Control: CanvasComponent
+          ComponentName: cmpToast
+          Properties:
+            Show: =locToast
+            Visible: =locToast
+            Kind: ="Danger"
+            Message: =locMsg
+            OnDismiss: |-
+              =UpdateContext({ locToast: false })
+            Width: =Min(960, Parent.Width - 2 * nfSpace.Lg)
+            Height: =nfSize.RowLg
+            X: =(Parent.Width - Self.Width) / 2
+            Y: =Parent.Height - Self.Height - nfSpace.Xxl
+      - tmrOnToast:
+          Control: Timer@2.1.0
+          Properties:
+            Duration: =6000
+            Visible: =false
+            Start: =locToast
+            AutoStart: =locToast
+            Repeat: =false
+            Reset: =true
+            OnTimerEnd: |-
+              =UpdateContext({ locToast: false })
+      - cmpOnBusy:
+          Control: CanvasComponent
+          ComponentName: cmpLoadingOverlay
+          Properties:
+            Show: =locBusy
+            Visible: =locBusy
+            Message: ="Sending..."
+            X: =0
+            Y: =0

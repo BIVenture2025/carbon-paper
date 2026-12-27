@@ -1,0 +1,240 @@
+App:
+  Properties:
+    Formulas: |-
+      =// =============================================================================
+
+      nfColorLight = {
+          Primary:       RGBA(47, 109, 168, 1),   // #2F6DA8
+          PrimaryHover:  RGBA(39, 89, 138, 1),   // #27598A
+          PrimarySoft:   RGBA(219, 228, 236, 1),   // #DBE4EC
+          PrimaryBorder: RGBA(174, 197, 218, 1),   // #AEC5DA
+          Canvas:        RGBA(255, 255, 255, 1),   // #FFFFFF
+          Surface:       RGBA(243, 244, 245, 1),   // #F3F4F5
+          SurfaceAlt:    RGBA(217, 219, 222, 1),   // #D9DBDE
+          Sidebar:       RGBA(20, 20, 22, 1),   // #141416
+          SidebarHover:  RGBA(44, 44, 45, 1),   // #2C2C2D
+          Overlay:       RGBA(0, 0, 0, 0.5),   // #000000
+          TextStrong:    RGBA(30, 31, 34, 1),   // #1E1F22
+          TextBody:      RGBA(81, 85, 92, 1),   // #51555C
+          TextMuted:     RGBA(92, 95, 103, 1),   // #5C5F67
+          TextFaint:     RGBA(154, 158, 164, 1),   // #9A9EA4
+          TextOnDark:    RGBA(255, 255, 255, 1),   // #FFFFFF
+          TextOnPrimary: RGBA(255, 255, 255, 1),   // #FFFFFF
+          Border:        RGBA(213, 214, 215, 1),   // #D5D6D7
+          BorderStrong:  RGBA(147, 148, 150, 1),   // #939496
+          Divider:       RGBA(226, 227, 228, 1),   // #E2E3E4
+          SuccessFill:   RGBA(215, 226, 221, 1),   // #D7E2DD
+          SuccessText:   RGBA(40, 87, 58, 1),   // #28573A
+          SuccessBorder: RGBA(164, 193, 175, 1),   // #A4C1AF
+          SuccessSolid:  RGBA(46, 117, 71, 1),   // #2E7547
+          WarnFill:      RGBA(234, 221, 212, 1),   // #EADDD4
+          WarnText:      RGBA(128, 65, 18, 1),   // #804112
+          WarnBorder:    RGBA(218, 180, 151, 1),   // #DAB497
+          WarnSolid:     RGBA(180, 83, 9, 1),   // #B45309
+          DangerFill:    RGBA(234, 218, 218, 1),   // #EADADA
+          DangerText:    RGBA(126, 49, 46, 1),   // #7E312E
+          DangerBorder:  RGBA(217, 170, 168, 1),   // #D9AAA8
+          DangerSolid:   RGBA(178, 58, 52, 1),   // #B23A34
+          NeutralFill:   RGBA(225, 227, 229, 1),   // #E1E3E5
+          NeutralText:   RGBA(86, 90, 96, 1),   // #565A60
+          NeutralBorder: RGBA(192, 195, 199, 1),   // #C0C3C7
+          GroupFill:     RGBA(216, 225, 234, 1),   // #D8E1EA
+          GroupText:     RGBA(41, 82, 121, 1),   // #295279
+          Transparent:   RGBA(0, 0, 0, 0),   // #000000
+          PrimaryText:   RGBA(47, 109, 168, 1),   // #2F6DA8
+          InfoFill:      RGBA(216, 225, 234, 1),   // #D8E1EA
+          InfoText:      RGBA(41, 82, 121, 1),   // #295279
+          InfoBorder:    RGBA(165, 190, 214, 1),   // #A5BED6
+          InfoSolid:     RGBA(47, 109, 168, 1),   // #2F6DA8
+          FocusRing:     RGBA(47, 109, 168, 1),   // #2F6DA8
+          Chart1:        RGBA(47, 109, 168, 1),   // #2F6DA8
+          Chart2:        RGBA(139, 63, 3, 1),   // #8B3F03
+          Chart3:        RGBA(7, 155, 139, 1),   // #079B8B
+          Chart4:        RGBA(105, 69, 135, 1),   // #694587
+          Chart5:        RGBA(156, 133, 26, 1),   // #9C851A
+          Chart6:        RGBA(135, 55, 97, 1),   // #873761
+          Chart7:        RGBA(116, 121, 130, 1),   // #747982
+          Chart8:        RGBA(217, 219, 222, 1)   // #D9DBDE
+      };
+
+      nfColorDark = {
+          Primary:       RGBA(99, 146, 190, 1),   // #6392BE
+          PrimaryHover:  RGBA(127, 166, 202, 1),   // #7FA6CA
+          PrimarySoft:   RGBA(37, 48, 59, 1),   // #25303B
+          PrimaryBorder: RGBA(48, 64, 81, 1),   // #304051
+          Canvas:        RGBA(14, 14, 15, 1),   // #0E0E0F
+          Surface:       RGBA(20, 20, 22, 1),   // #141416
+          SurfaceAlt:    RGBA(24, 25, 27, 1),   // #18191B
+          Sidebar:       RGBA(8, 8, 8, 1),   // #080808
+          SidebarHover:  RGBA(33, 33, 33, 1),   // #212121
+          Overlay:       RGBA(0, 0, 0, 0.7),   // #000000
+          TextStrong:    RGBA(255, 255, 255, 1),   // #FFFFFF
+          TextBody:      RGBA(199, 199, 200, 1),   // #C7C7C8
+          TextMuted:     RGBA(160, 161, 162, 1),   // #A0A1A2
+          TextFaint:     RGBA(118, 119, 120, 1),   // #767778
+          TextOnDark:    RGBA(255, 255, 255, 1),   // #FFFFFF
+          TextOnPrimary: RGBA(17, 17, 17, 1),   // #111111
+          Border:        RGBA(53, 53, 55, 1),   // #353537
+          BorderStrong:  RGBA(126, 126, 127, 1),   // #7E7E7F
+          Divider:       RGBA(39, 39, 41, 1),   // #272729
+          SuccessFill:   RGBA(27, 47, 36, 1),   // #1B2F24
+          SuccessText:   RGBA(119, 165, 135, 1),   // #77A587
+          SuccessBorder: RGBA(30, 59, 42, 1),   // #1E3B2A
+          SuccessSolid:  RGBA(46, 117, 71, 1),   // #2E7547
+          WarnFill:      RGBA(65, 38, 18, 1),   // #412612
+          WarnText:      RGBA(206, 143, 95, 1),   // #CE8F5F
+          WarnBorder:    RGBA(84, 45, 17, 1),   // #542D11
+          WarnSolid:     RGBA(180, 83, 9, 1),   // #B45309
+          DangerFill:    RGBA(64, 31, 30, 1),   // #401F1E
+          DangerText:    RGBA(205, 127, 123, 1),   // #CD7F7B
+          DangerBorder:  RGBA(83, 35, 34, 1),   // #532322
+          DangerSolid:   RGBA(178, 58, 52, 1),   // #B23A34
+          NeutralFill:   RGBA(59, 59, 61, 1),   // #3B3B3D
+          NeutralText:   RGBA(193, 194, 195, 1),   // #C1C2C3
+          NeutralBorder: RGBA(76, 76, 78, 1),   // #4C4C4E
+          GroupFill:     RGBA(42, 55, 69, 1),   // #2A3745
+          GroupText:     RGBA(154, 184, 213, 1),   // #9AB8D5
+          Transparent:   RGBA(0, 0, 0, 0),   // #000000
+          PrimaryText:   RGBA(99, 146, 190, 1),   // #6392BE
+          InfoFill:      RGBA(28, 45, 63, 1),   // #1C2D3F
+          InfoText:      RGBA(120, 160, 198, 1),   // #78A0C6
+          InfoBorder:    RGBA(31, 56, 80, 1),   // #1F3850
+          InfoSolid:     RGBA(47, 109, 168, 1),   // #2F6DA8
+          FocusRing:     RGBA(99, 146, 190, 1),   // #6392BE
+          Chart1:        RGBA(47, 109, 168, 1),   // #2F6DA8
+          Chart2:        RGBA(139, 63, 3, 1),   // #8B3F03
+          Chart3:        RGBA(7, 155, 139, 1),   // #079B8B
+          Chart4:        RGBA(105, 69, 135, 1),   // #694587
+          Chart5:        RGBA(156, 133, 26, 1),   // #9C851A
+          Chart6:        RGBA(135, 55, 97, 1),   // #873761
+          Chart7:        RGBA(116, 121, 130, 1),   // #747982
+          Chart8:        RGBA(217, 219, 222, 1)   // #D9DBDE
+      };
+
+      nfIsDark = false;
+      nfColor  = If(nfIsDark, nfColorDark, nfColorLight);
+
+      nfHex(c: Color): Text = Mid(JSON(c), 2, 7);      // "#rrggbb" for HTML/SVG strings
+      nfHexA(c: Color): Text = Mid(JSON(c), 2, 9);     // "#rrggbbaa"
+
+      nfFont = "'Segoe UI', 'Segoe UI', sans-serif";
+
+      nfType = {
+          PageTitle:   56,
+          SectionHead: 40,
+          CardTitle:   36,
+          Subhead:     32,
+          ChromeTitle: 30,
+          Body:        28,
+          Input:       32,
+          Small:       26,
+          Caption:     24,
+          Micro:       22
+      };
+
+      nfSpace = {
+          Xxs:     4,
+          Xs:      8,
+          Sm:      16,
+          Md:      24,
+          Lg:      32,
+          Xl:      40,
+          Xxl:     48,
+          Section: 64
+      };
+
+      nfRadius = {
+          Sm:   12,
+          Md:   16,
+          MdLg: 20,
+          Lg:   24,
+          Xl:   32,
+          Pill: 999
+      };
+
+      nfSize = {
+          Border:    2,
+          FocusRing: 4,
+          IconSm:    32,
+          Icon:      40,
+          IconLg:    48,
+          HitTarget: 72,
+          Touch:     88,
+          RowSm:     64,
+          Row:       80,
+          RowLg:     112
+      };
+
+      nfIsMobile  = App.Width < 1280;
+      nfIsDesktop = App.Width >= 2048;
+      nfPageMaxW  = 2400;
+
+      nfChart = Table({ Key: "Chart1", Color: nfColor.Chart1 }, { Key: "Chart2", Color: nfColor.Chart2 }, { Key: "Chart3", Color: nfColor.Chart3 }, { Key: "Chart4", Color: nfColor.Chart4 }, { Key: "Chart5", Color: nfColor.Chart5 }, { Key: "Chart6", Color: nfColor.Chart6 }, { Key: "Chart7", Color: nfColor.Chart7 }, { Key: "Chart8", Color: nfColor.Chart8 });
+
+
+      nfDateList := Type([Date]);                       // a holiday list: [Date(2026, 12, 25), ...]
+      nfNoHolidays = Filter([Date(2000, 1, 1)], false); // a typed empty holiday list
+
+      // ---- text ----------------------------------------------------------------------------------------
+      nfText(t: Text): Text = "" & t;
+      nfTruncate(t: Text, n: Number): Text = If(Len(t) > n, Left(t, Max(0, n - 1)) & "…", t);
+      nfInitials(name: Text): Text = Upper(Concat(FirstN(Split(Trim(name), " "), 2), Left(Value, 1)));
+
+      // ---- numbers and money ---------------------------------------------------------------------------
+      nfMoney(n: Number, symbol: Text): Text = If(n < 0, "-", "") & symbol & Text(Abs(n), "#,##0.00", "en-US");
+      nfRM(n: Number): Text = nfMoney(n, "RM");          // RM1,234.50 - no space (malaysia.gov.my / BNM text usage)
+      nfPct(x: Number, dp: Number): Text = Text(x * 100, If(dp <= 0, "0", "0." & Left("000000", dp)), "en-US") & "%";
+
+      // ---- dates (Monday-first weeks) ------------------------------------------------------------------
+      nfIsWeekend(d: Date): Boolean = Weekday(d, StartOfWeek.Monday) > 5;
+      nfStartOfWeek(d: Date): Date = DateAdd(d, 1 - Weekday(d, StartOfWeek.Monday), TimeUnit.Days);
+      nfEndOfMonth(d: Date): Date = DateAdd(Date(Year(d), Month(d) + 1, 1), -1, TimeUnit.Days);
+      nfWorkingDays(start: Date, finish: Date, holidays: nfDateList): Number =
+          CountRows(
+              Filter(
+                  ForAll(Sequence(Max(0, DateDiff(start, finish, TimeUnit.Days) + 1), 0) As i, DateAdd(start, i.Value, TimeUnit.Days)),
+                  Weekday(Value, StartOfWeek.Monday) <= 5 && !(Value in holidays)
+              )
+          );
+      nfAddWorkingDays(start: Date, n: Number, holidays: nfDateList): Date =
+          If(
+              n <= 0,
+              start,
+              With(
+                  { wd: Filter(
+                          ForAll(Sequence(n * 2 + 14, 1) As i, DateAdd(start, i.Value, TimeUnit.Days)),
+                          Weekday(Value, StartOfWeek.Monday) <= 5 && !(Value in holidays)
+                      ) },
+                  Index(wd, Min(CountRows(wd), n)).Value
+              )
+          );
+
+      // ---- validation (IsMatch matches the WHOLE string by default) -------------------------------------
+      nfIsEmail(t: Text): Boolean = IsMatch(Trim(t), Match.Email);
+      nfIsMyMobile(t: Text): Boolean =
+          IsMatch(Substitute(Substitute(Substitute(t, " ", ""), "-", ""), "+", ""), "(60|0)(1[02-46-9]\d{7}|1[15]\d{8})");
+      nfIsMyPostcode(t: Text): Boolean = IsMatch(t, "\d{5}");
+
+      // ---- colour (JSON(Color) is "#rrggbbaa" inside quotes: R at 3, G at 5, B at 7) --------------------
+      nfLin(v: Number): Number = With({ s: v / 255 }, If(s <= 0.03928, s / 12.92, Power((s + 0.055) / 1.055, 2.4)));
+      nfLuminance(c: Color): Number =
+          With({ j: JSON(c) },
+              0.2126 * nfLin(Hex2Dec(Mid(j, 3, 2))) + 0.7152 * nfLin(Hex2Dec(Mid(j, 5, 2))) + 0.0722 * nfLin(Hex2Dec(Mid(j, 7, 2))));
+      nfContrast(a: Color, b: Color): Number =
+          With({ la: nfLuminance(a), lb: nfLuminance(b) }, (Max(la, lb) + 0.05) / (Min(la, lb) + 0.05));
+      nfOnColor(fill: Color): Color = If(nfContrast(fill, Color.White) >= nfContrast(fill, RGBA(17, 17, 17, 1)), Color.White, RGBA(17, 17, 17, 1));
+
+      // ---- behaviour helpers (Void UDFs: body in braces, learn.microsoft.com object-app) ----------------
+      nfToast(kind: Text, message: Text): Void = { Set(gblToast, { Show: true, Kind: kind, Message: message }) };
+
+
+      // ---- The rules, EU regulation 2025/2620 and 2025/2621 for goods of 2026 ----
+      cpMarkup = 1.1;                 // 10% on top of an EU value in 2026
+      cpFree = 0.975;                 // share of the EU benchmark that is still free in 2026
+      cpLimit = 50;                   // tonnes a year: a buyer at or under it is outside the rule
+      cpEU(v: Number, b: Number): Number = Max(0, v * cpMarkup - cpFree * b);                                                                    // certificates per tonne, nothing proven
+      cpOwn(making: Number, ratio: Number, mill: Number, process: Number, material: Number): Number = Max(0, making + ratio * mill - cpFree * (process + ratio * material));   // certificates per tonne, proven
+      cpEuro(n: Number): Text = "€" & Text(n, "#,##0");
+      cpWord(s: Text): Text = Switch(s, "ACCEPTED", "Accepted", "WAITING", "Sent", "CHECKING", "Being checked", "REFUSED", "Sent back", "No letter");
+      cpKind(s: Text): Text = Switch(s, "ACCEPTED", "OK", "WAITING", "INFO", "CHECKING", "INFO", "REFUSED", "HIGH", "MED");
+    StartScreen: =scrStart

@@ -1,0 +1,246 @@
+Screens:
+  scrPick:
+    Properties:
+      Fill: =nfColor.Surface
+    Children:
+      - cntPickRoot:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            LayoutDirection: =LayoutDirection.Vertical
+            LayoutGap: =0
+            DropShadow: =DropShadow.None
+            LayoutAlignItems: =LayoutAlignItems.Center
+            Width: =Parent.Width
+            Height: =Parent.Height
+            Fill: =nfColor.Surface
+          Children:
+            - cntPickBody:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =nfSpace.Md
+                  DropShadow: =DropShadow.None
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  FillPortions: =1
+                  Width: =Min(Parent.Width, 1040)
+                  Height: =Parent.Height
+                  LayoutMinHeight: =0
+                  LayoutOverflowY: =LayoutOverflow.Hide
+                  PaddingTop: =nfSpace.Xl
+                  PaddingBottom: =nfSpace.Xl
+                  PaddingLeft: =nfSpace.Xl
+                  PaddingRight: =nfSpace.Xl
+                Children:
+                  - cntPiHead:
+                      Control: GroupContainer@1.5.0
+                      Variant: AutoLayout
+                      Properties:
+                        LayoutDirection: =LayoutDirection.Horizontal
+                        LayoutGap: =nfSpace.Md
+                        DropShadow: =DropShadow.None
+                        Height: =88
+                        LayoutMinHeight: =88
+                        FillPortions: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        LayoutAlignItems: =LayoutAlignItems.Center
+                      Children:
+                        - btnPiBack:
+                            Control: Classic/Button@2.2.0
+                            Properties:
+                              Text: ="‹ Back"
+                              OnSelect: =Navigate(scrStart, ScreenTransition.None)
+                              Height: =88
+                              Size: =22.5
+                              Font: =Font.'Segoe UI'
+                              FontWeight: =FontWeight.Semibold
+                              Fill: =nfColor.Transparent
+                              HoverFill: =nfColor.PrimarySoft
+                              PressedFill: =nfColor.PrimarySoft
+                              Color: =nfColor.TextBody
+                              HoverColor: =nfColor.TextBody
+                              PressedColor: =nfColor.TextBody
+                              BorderColor: =nfColor.Transparent
+                              HoverBorderColor: =nfColor.Primary
+                              PressedBorderColor: =nfColor.Primary
+                              BorderThickness: =2
+                              BorderStyle: =BorderStyle.Solid
+                              FocusedBorderColor: =nfColor.TextStrong
+                              FocusedBorderThickness: =4
+                              DisabledFill: =nfColor.SurfaceAlt
+                              DisabledColor: =nfColor.TextMuted
+                              DisabledBorderColor: =nfColor.SurfaceAlt
+                              AlignInContainer: =AlignInContainer.Stretch
+                              LayoutMinHeight: =88
+                              LayoutMinWidth: =0
+                              FillPortions: =0
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              Width: =220
+                              Align: =Align.Left
+                              PaddingLeft: =0
+                        - txtPiCount:
+                            Control: ModernText@1.0.0
+                            Properties:
+                              Text: =CountRows(colS) & " shipments"
+                              Size: =28
+                              Color: =nfColor.TextMuted
+                              Wrap: =true
+                              AccessibleLabel: =CountRows(colS) & " shipments"
+                              AutoHeight: =true
+                              AlignInContainer: =AlignInContainer.Center
+                              PaddingTop: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              PaddingRight: =0
+                              Align: =Align.Right
+                              FillPortions: =1
+                  - txtPiTitle:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: ="Which shipment?"
+                        Size: =52
+                        Color: =nfColor.TextStrong
+                        Wrap: =true
+                        AccessibleLabel: ="Which shipment?"
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        FontWeight: =FontWeight.Bold
+                  - galSrAll:
+                      Control: Gallery@2.15.0
+                      Variant: Vertical
+                      Properties:
+                        Items: =SortByColumns(colS, "Title", SortOrder.Descending)
+                        TemplateSize: =156
+                        TemplatePadding: =0
+                        ShowScrollbar: =false
+                        AccessibleLabel: ="Shipments, newest first"
+                        TabIndex: =0
+                        LoadingSpinner: =LoadingSpinner.Data
+                        FillPortions: =1
+                        LayoutMinHeight: =400
+                        Height: =Parent.Height
+                      Children:
+                        - cntSrRow:
+                            Control: GroupContainer@1.5.0
+                            Variant: AutoLayout
+                            Properties:
+                              LayoutDirection: =LayoutDirection.Vertical
+                              LayoutGap: =nfSpace.Xs
+                              DropShadow: =DropShadow.None
+                              LayoutAlignItems: =LayoutAlignItems.Stretch
+                              Width: =Parent.TemplateWidth
+                              Height: =Parent.TemplateHeight - nfSpace.Sm
+                              LayoutMinHeight: =0
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              PaddingTop: =nfSpace.Md
+                              PaddingBottom: =nfSpace.Md
+                              PaddingLeft: =nfSpace.Md
+                              PaddingRight: =nfSpace.Md
+                              Fill: =nfColor.Canvas
+                            Children:
+                              - cntSrTop:
+                                  Control: GroupContainer@1.5.0
+                                  Variant: AutoLayout
+                                  Properties:
+                                    LayoutDirection: =LayoutDirection.Horizontal
+                                    LayoutGap: =nfSpace.Sm
+                                    DropShadow: =DropShadow.None
+                                    Height: =52
+                                    LayoutMinHeight: =52
+                                    FillPortions: =0
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    LayoutAlignItems: =LayoutAlignItems.Center
+                                  Children:
+                                    - txtSrWhat:
+                                        Control: ModernText@1.0.0
+                                        Properties:
+                                          Text: =ThisItem.Product & ", " & Text(ThisItem.Tonnes, "0.0") & " t"
+                                          Size: =32
+                                          Color: =nfColor.TextStrong
+                                          Wrap: =false
+                                          AccessibleLabel: =ThisItem.Product & ", " & Text(ThisItem.Tonnes, "0.0") & " t"
+                                          AutoHeight: =true
+                                          AlignInContainer: =AlignInContainer.Center
+                                          PaddingTop: =0
+                                          PaddingBottom: =0
+                                          PaddingLeft: =0
+                                          PaddingRight: =0
+                                          FillPortions: =1
+                                          FontWeight: =FontWeight.Semibold
+                                    - txtSrCost:
+                                        Control: ModernText@1.0.0
+                                        Properties:
+                                          Text: =cpEuro(ThisItem.NowCost)
+                                          Size: =32
+                                          Color: =nfColor.TextStrong
+                                          Wrap: =true
+                                          AccessibleLabel: =cpEuro(ThisItem.NowCost)
+                                          AutoHeight: =true
+                                          AlignInContainer: =AlignInContainer.Center
+                                          PaddingTop: =0
+                                          PaddingBottom: =0
+                                          PaddingLeft: =0
+                                          PaddingRight: =0
+                                          Align: =Align.Right
+                                          Width: =180
+                                          FillPortions: =0
+                                          FontWeight: =FontWeight.Semibold
+                              - txtSrSub:
+                                  Control: ModernText@1.0.0
+                                  Properties:
+                                    Text: =ThisItem.Title & ", " & Text(ThisItem.ShipDate, "d mmm", "en-US") & ", " & ThisItem.Buyer & If(ThisItem.Pays, "", ", too small to pay")
+                                    Size: =28
+                                    Color: =nfColor.TextMuted
+                                    Wrap: =true
+                                    AccessibleLabel: =ThisItem.Title & ", " & Text(ThisItem.ShipDate, "d mmm", "en-US") & ", " & ThisItem.Buyer & If(ThisItem.Pays, "", ", too small to pay")
+                                    AutoHeight: =false
+                                    AlignInContainer: =AlignInContainer.Stretch
+                                    PaddingTop: =0
+                                    PaddingBottom: =0
+                                    PaddingLeft: =0
+                                    PaddingRight: =0
+                                    Height: =44
+                                    LayoutMinHeight: =44
+                        - btnSrRow:
+                            Control: Classic/Button@2.2.0
+                            Properties:
+                              Text: =ThisItem.Title & ", " & ThisItem.Product
+                              OnSelect: =Set(gblS, ThisItem); Set(gblL, LookUp(colL2, Title = ThisItem.PaperId)); Set(gblP, LookUp(colP, Title = ThisItem.Product)); Set(gblFresh, true); Navigate(scrOne, ScreenTransition.None)
+                              Height: =Parent.TemplateHeight - nfSpace.Sm
+                              Size: =12
+                              Font: =Font.'Segoe UI'
+                              FontWeight: =FontWeight.Semibold
+                              Fill: =nfColor.Transparent
+                              HoverFill: =RGBA(47, 109, 168, 0.10)
+                              PressedFill: =RGBA(47, 109, 168, 0.20)
+                              Color: =nfColor.Transparent
+                              HoverColor: =nfColor.Transparent
+                              PressedColor: =nfColor.Transparent
+                              BorderColor: =nfColor.Transparent
+                              HoverBorderColor: =nfColor.Primary
+                              PressedBorderColor: =nfColor.Primary
+                              BorderThickness: =2
+                              BorderStyle: =BorderStyle.Solid
+                              FocusedBorderColor: =nfColor.TextStrong
+                              FocusedBorderThickness: =4
+                              DisabledFill: =nfColor.SurfaceAlt
+                              DisabledColor: =nfColor.TextMuted
+                              DisabledBorderColor: =nfColor.SurfaceAlt
+                              RadiusTopLeft: =nfRadius.Lg
+                              RadiusTopRight: =nfRadius.Lg
+                              RadiusBottomLeft: =nfRadius.Lg
+                              RadiusBottomRight: =nfRadius.Lg
+                              X: =0
+                              Y: =0
+                              Width: =Parent.TemplateWidth

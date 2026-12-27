@@ -1,0 +1,28 @@
+model Model
+	culture: en-MY
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-MY
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Shipment", "Letter", "Origin Cost", "Letter Cost", "Setting", "Product", "Buyer", "Guide Page", "Build Step", "Word", "Assumption", "_Measures"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Shipment
+ref table Letter
+ref table 'Origin Cost'
+ref table 'Letter Cost'
+ref table Setting
+ref table Product
+ref table Buyer
+ref table 'Guide Page'
+ref table 'Build Step'
+ref table Word
+ref table Assumption
+ref table _Measures
+

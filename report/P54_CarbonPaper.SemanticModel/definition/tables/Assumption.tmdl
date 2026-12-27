@@ -1,0 +1,51 @@
+/// What the figures assume.
+table Assumption
+	lineageTag: 3384165c-30be-575d-aae0-c45c6040792c
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 99f6237c-bcae-53d5-96ff-f8357eb4e65d
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Assumption
+		dataType: string
+		lineageTag: c904106e-1a40-5276-b194-dc78b9389069
+		summarizeBy: none
+		sourceColumn: Assumption
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Used
+		dataType: string
+		lineageTag: c65e683d-bea1-5b31-bb38-064bbd31e63b
+		summarizeBy: none
+		sourceColumn: Used
+
+		annotation SummarizationSetBy = Automatic
+
+	column Basis
+		dataType: string
+		lineageTag: 8a5535af-a1d9-5685-8b08-f71d24710dbd
+		summarizeBy: none
+		sourceColumn: Basis
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Assumption = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"The shipments","180 shipments, 7 buyers, 4 mills and their letters","Made up by a script"},{2,"The EU's part","Values, benchmarks and prices for 2026","Real, European Commission"},{3,"The EU's rule","10% on top of its number, 97.5% of a benchmark is free","Real, for goods of 2026"},{4,"Our own making","0.08 t for steel, 0.12 t for aluminium, and 5 to 6% waste","My choice"},{5,"Small buyers","50 tonnes a year or less: nothing to pay","I count our shipments only"}},
+				    Result = #table(type table [Order = Int64.Type, Assumption = text, Used = text, Basis = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

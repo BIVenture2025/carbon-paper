@@ -1,0 +1,33 @@
+/// Default choices the report reads. Written from the settings file.
+table Setting
+	lineageTag: f21d3500-a7b7-54b5-82a3-2c6077876dae
+
+	column Setting
+		isKey
+		dataType: string
+		lineageTag: 2147617a-cb51-58a5-9025-9600054e2a82
+		summarizeBy: none
+		sourceColumn: Setting
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		formatString: 0
+		lineageTag: 1c1cb689-97a3-5e49-ae41-4f356e8adbc4
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Setting = m
+		mode: import
+		source =
+				let
+				    Rows = {{"Limit",50}},
+				    Result = #table(type table [Setting = text, Value = number], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

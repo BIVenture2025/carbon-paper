@@ -1,0 +1,272 @@
+/// All measures, in folders.
+table _Measures
+	lineageTag: f9a509c4-d146-502f-98a9-e118b7990afd
+
+	/// Shipments in the filter.
+	measure Shipments = COUNTROWS ( Shipment )
+		formatString: #,0
+		displayFolder: The bill
+		lineageTag: 19615911-9059-5883-b804-3ab5f7f0f666
+
+	/// Tonnes shipped to Europe.
+	measure 'Tonnes Shipped' = SUM ( Shipment[Tonnes] )
+		formatString: #,0
+		displayFolder: The bill
+		lineageTag: bc3e9e7c-a9b9-590b-8014-dbdbcc9f7dfd
+
+	/// Cost with the EU's number for everything, euros.
+	measure 'No Letter' = SUM ( Shipment[Cost No Letter] )
+		formatString: €#,0
+		displayFolder: The bill
+		lineageTag: 2aa40d7e-83bb-5b66-bf91-2d729cc15742
+
+	/// Cost with the letters accepted so far, euros.
+	measure Today = SUM ( Shipment[Cost Today] )
+		formatString: €#,0
+		displayFolder: The bill
+		lineageTag: b865a0d1-26c4-5e59-970f-6325d5785338
+
+	/// Cost if every mill proves the number it expects, euros.
+	measure 'All Letters' = SUM ( Shipment[Cost All Letters] )
+		formatString: €#,0
+		displayFolder: The bill
+		lineageTag: 82938137-f343-56c7-8b0e-37cc07d3c70c
+
+	/// Cost today for each tonne shipped, euros.
+	measure 'Per Tonne Today' = DIVIDE ( [Today], [Tonnes Shipped] )
+		formatString: €#,0
+		displayFolder: The bill
+		lineageTag: 34bd78e6-6792-5bc9-ae2c-fae5a689fed5
+
+	/// Buyers at or under the limit, who pay nothing.
+	measure 'Buyers Outside' = COUNTROWS ( FILTER ( Buyer, [Tonnes Shipped] <= Local.Setting ( "Limit" ) ) ) + 0
+		formatString: #,0
+		displayFolder: The bill
+		lineageTag: 18500b2e-5c8d-5df8-8c14-73454bf229e2
+
+	/// If the buyer is inside the rule.
+	measure 'Buyer Rule' = IF ( NOT ISBLANK ( [Shipments] ), IF ( SUM ( Shipment[Buyer Pays] ) > 0, "Pays", "Too small to pay" ) )
+		displayFolder: The bill
+		lineageTag: baf37bdf-d18d-5a13-8a04-bce902e6dcab
+
+	/// What the accepted letters took off, euros.
+	measure 'Cut So Far' = [No Letter] - [Today]
+		formatString: €#,0
+		displayFolder: Which letter
+		lineageTag: fc90378b-14bd-5bbe-9197-4fbe0d138a73
+
+	/// What the missing letters could take off, euros.
+	measure 'Still To Win' = [Today] - [All Letters]
+		formatString: €#,0
+		displayFolder: Which letter
+		lineageTag: df20c68d-7bab-5675-af30-d34014b11800
+
+	/// Letters in the filter.
+	measure Letters = COUNTROWS ( Letter )
+		formatString: #,0
+		displayFolder: Which letter
+		lineageTag: d0c56d21-ee04-53aa-8338-497cda074526
+
+	/// Letters a person accepted.
+	measure 'Letters Accepted' = Local.LettersWith ( "ACCEPTED" )
+		formatString: #,0
+		displayFolder: Which letter
+		lineageTag: e9b5756e-13d3-556c-b1d0-b73cd7a4c0f3
+
+	/// Letters a person sent back.
+	measure 'Letters Sent Back' = Local.LettersWith ( "REFUSED" )
+		formatString: #,0
+		displayFolder: Which letter
+		lineageTag: 9d4ae564-5f39-5a9f-b630-e4963aa4ccf4
+
+	/// The missing letter that could cut most.
+	measure 'Next Letter' = MAXX ( TOPN ( 1, VALUES ( Letter[Letter] ), [Still To Win], DESC, Letter[Letter], ASC ), Letter[Letter] )
+		displayFolder: Which letter
+		lineageTag: 1ef24e35-1c4c-5a7f-bff1-fc6a84705f41
+
+	/// What the next letter could take off, euros.
+	measure 'Next Letter Cut' = MAXX ( VALUES ( Letter[Letter] ), [Still To Win] )
+		formatString: €#,0
+		displayFolder: Which letter
+		lineageTag: f538d6bc-e20a-5c3e-b6cd-cf0631fa30ed
+
+	/// Cost of one tonne with the EU's number, euros. For one product and one origin.
+	measure 'Origin Tonne' = SUM ( 'Origin Cost'[Cost Per Tonne] )
+		formatString: €#,0
+		displayFolder: Same product
+		lineageTag: 3a90b800-16cd-59e2-a826-a5173c66423b
+
+	/// One tonne from Malaysia with the EU's number, euros. Does not follow a click on an origin.
+	measure 'Malaysia Tonne' = Local.HomeCost ( )
+		formatString: €#,0
+		displayFolder: Same product
+		lineageTag: 334f21d2-8207-5c4e-ba76-fe9442ffc338
+
+	/// The EU's number for Malaysia, tonnes of CO2 per tonne.
+	measure 'Malaysia EU Number' = CALCULATE ( SUM ( 'Origin Cost'[EU Number] ), 'Origin Cost'[Origin] = "Malaysia" )
+		formatString: 0.000
+		displayFolder: Same product
+		lineageTag: a106a6d9-f3a6-5a37-9b20-7dda0cec72d2
+
+	/// Origins with a number of their own in the EU file.
+	measure 'Own Numbers' = CALCULATE ( COUNTROWS ( 'Origin Cost' ), 'Origin Cost'[Listed As] <> "Other countries", REMOVEFILTERS ( 'Origin Cost'[Origin] ) )
+		formatString: #,0
+		displayFolder: Same product
+		lineageTag: 1a05ff96-fc26-5a9e-a22e-32a53a3eb6ea
+
+	/// One tonne with the mill's number, euros.
+	measure 'Letter Tonne' = AVERAGE ( 'Letter Cost'[Cost Per Tonne] )
+		formatString: €#,0
+		displayFolder: Same product
+		lineageTag: 31c5d3b6-a984-5cd6-bcbb-890b07b47c8c
+
+	/// The mill's number, tonnes of CO2 per tonne of material.
+	measure 'Letter Number' = AVERAGE ( 'Letter Cost'[Mill Number] )
+		formatString: 0.00
+		displayFolder: Same product
+		lineageTag: d74b5e5f-8799-554b-ba67-02607be2e540
+
+	/// One tonne with the mill's number, the lowest of our mills, euros.
+	measure 'Lowest Letter Tonne' = CALCULATE ( MIN ( 'Letter Cost'[Cost Per Tonne] ), REMOVEFILTERS ( Letter ) )
+		formatString: €#,0
+		displayFolder: Same product
+		lineageTag: 9c471a4f-3586-59d9-9f8a-d0e383ac3b8b
+
+	/// One tonne with the mill's number, the highest of our mills, euros.
+	measure 'Highest Letter Tonne' = CALCULATE ( MAX ( 'Letter Cost'[Cost Per Tonne] ), REMOVEFILTERS ( Letter ) )
+		formatString: €#,0
+		displayFolder: Same product
+		lineageTag: 268cf5b4-9caa-52ac-86de-f01f22313084
+
+	/// Which list the number comes from.
+	measure 'Listed Note' =
+			VAR ListedAs = CALCULATE ( SELECTEDVALUE ( 'Origin Cost'[Listed As] ), 'Origin Cost'[Origin] = "Malaysia" )
+			RETURN
+				IF ( ListedAs = "Malaysia", "The EU file has a number for Malaysia", "The EU file has no number for Malaysia, so it uses the one for other countries" )
+		displayFolder: Same product
+		lineageTag: f1291cef-2537-59d7-99bd-a8075ba33608
+
+	/// Malaysia in the accent colour, the others in grey.
+	measure 'Colour Origin' = IF ( SELECTEDVALUE ( 'Origin Cost'[Origin] ) = "Malaysia", [Colour Accent], [Colour Soft] )
+		isHidden
+		displayFolder: Colours
+		lineageTag: 42b38ccf-70cd-5c6d-8172-c4b14e669a17
+
+	/// Headline of the bill page.
+	measure 'Headline Bill' = Local.Euro ( [Today] ) & " at Europe's border so far in 2026. With no letters: " & Local.Euro ( [No Letter] )
+		displayFolder: Headlines
+		lineageTag: 811647fd-2c0f-547a-91c7-db504fdfc51d
+
+	/// Headline of the letters page.
+	measure 'Headline Letters' = IF ( [Next Letter Cut] > 0, "Ask next for the letter of " & [Next Letter] & ". It could cut " & Local.Euro ( [Next Letter Cut] ), "Every letter in this view is accepted" )
+		displayFolder: Headlines
+		lineageTag: 3f715a72-9842-5c44-8fd0-abe44cbd78cf
+
+	/// Headline of the same product page; follows the pick.
+	measure 'Headline Same' = "Nothing proven: one tonne of " & SELECTEDVALUE ( Product[One Of It], "a product" ) & " from Malaysia costs " & Local.Euro ( [Malaysia Tonne] )
+		displayFolder: Headlines
+		lineageTag: f778cde9-3b83-5905-86e0-7505a9b39aa7
+
+	/// Shipments and tonnes.
+	measure 'Ref No Letter' = FORMAT ( [Shipments], "#,0" ) & " shipments, " & FORMAT ( [Tonnes Shipped], "#,0" ) & " tonnes"
+		displayFolder: Card notes
+		lineageTag: 0058d7ff-6aa8-506c-98ab-106724d60cb4
+
+	/// Letters accepted.
+	measure 'Ref Today' = FORMAT ( [Letters Accepted], "0" ) & " of " & FORMAT ( [Letters], "0" ) & " letters accepted"
+		displayFolder: Card notes
+		lineageTag: e163c3dd-6a1d-5c29-a0a1-8824d310d60b
+
+	/// What it assumes.
+	measure 'Ref All' = "If each mill proves its number"  // dax-ok: STATIC_TEXT a card note must be a measure
+		displayFolder: Card notes
+		lineageTag: 9e84f7cd-db57-510d-a928-4316a187657f
+
+	/// The rule.
+	measure 'Ref Outside' = "50 tonnes a year or less"  // dax-ok: STATIC_TEXT a card note must be a measure
+		displayFolder: Card notes
+		lineageTag: 46dd3279-77fd-50ad-8fe8-2e21a7a7c913
+
+	/// Share cut.
+	measure 'Ref Cut' = FORMAT ( DIVIDE ( [Cut So Far], [No Letter] ), "0%" ) & " of the bill with no letters"
+		displayFolder: Card notes
+		lineageTag: 3700d2ed-fd49-5635-be67-68d46fc74bd7
+
+	/// Where it comes from.
+	measure 'Ref Still' = "From the letters we do not have"  // dax-ok: STATIC_TEXT a card note must be a measure
+		displayFolder: Card notes
+		lineageTag: cb3b6478-aba1-523b-b1eb-e18e0ec2e3e7
+
+	/// Who decides.
+	measure 'Ref Accepted' = "A person said yes"  // dax-ok: STATIC_TEXT a card note must be a measure
+		displayFolder: Card notes
+		lineageTag: 6e79db4d-b3f4-58ee-9e44-4f4d18ac16eb
+
+	/// Why it was sent back.
+	measure 'Ref Back' = IF ( [Letters Sent Back] > 0, "The letter was for another year", "None in this view" )
+		displayFolder: Card notes
+		lineageTag: 78a2af59-b835-568d-a57e-05f9b9980088
+
+	/// The EU's number.
+	measure 'Ref Malaysia' = FORMAT ( [Malaysia EU Number], "0.000" ) & " t of CO2 per tonne"
+		displayFolder: Card notes
+		lineageTag: 8c24d38a-2760-5434-af89-98824d905939
+
+	/// Where it is counted.
+	measure 'Ref Own' = "In the EU file, for this product"  // dax-ok: STATIC_TEXT a card note must be a measure
+		displayFolder: Card notes
+		lineageTag: 45b6cc8d-760a-5338-98b0-0954b8c7432b
+
+	/// Which mill.
+	measure 'Ref Letter Low' = "The lowest of our made-up mills"  // dax-ok: STATIC_TEXT a card note must be a measure
+		displayFolder: Card notes
+		lineageTag: 260f3db4-e4f7-5b2c-a48a-fb2fb0baf803
+
+	/// Which mill.
+	measure 'Ref Letter High' = "The highest of our made-up mills"  // dax-ok: STATIC_TEXT a card note must be a measure
+		displayFolder: Card notes
+		lineageTag: aafe184c-8510-5cfc-82eb-434c928137d8
+
+	/// From the design system: ink.
+	measure 'Colour Quiet' = "#1E1F22" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: 143a3a58-56d0-59ed-867c-b97887006e47
+
+	/// From the design system: ink_2.
+	measure 'Colour Muted' = "#51555C" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: a148667d-64ce-55c2-8087-6bfbc0a212c7
+
+	/// From the design system: anchor.
+	measure 'Colour Accent' = "#2F6DA8" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: c6cdbcd1-888b-5785-9de3-8e7e2681dd39
+
+	/// From the design system: ink_3.
+	measure 'Colour Soft' = "#747982" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: ca0bb0ef-17ff-5ef6-9a7a-e225426e694f
+
+	column Blank
+		dataType: string
+		isHidden
+		lineageTag: 4b1ca66a-7d65-51af-96fa-71968e5daf2a
+		summarizeBy: none
+		sourceColumn: Blank
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Result = #table(type table [Blank = text], {})
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

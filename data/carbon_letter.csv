@@ -1,0 +1,8 @@
+code,mill,material,how_made,status,letter_year,expected_number
+CP-1,Northmill,Wire rod,Blast furnace,ACCEPTED,2026,2.25
+CP-2,Rivermill,Wire rod,Scrap furnace,ACCEPTED,2026,0.35
+CP-3,Northmill,Steel sheet,Blast furnace,NONE,0,2.3
+CP-4,Harbourmill,Steel sheet,Blast furnace,REFUSED,2024,2.15
+CP-5,Harbourmill,Steel sections,Blast furnace,NONE,0,2.2
+CP-6,Rivermill,Steel sections,Scrap furnace,NONE,0,0.38
+CP-7,Lakeside Smelter,Aluminium billet,First-time aluminium,NONE,0,1.65

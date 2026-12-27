@@ -1,0 +1,170 @@
+Screens:
+  scrSent:
+    Properties:
+      Fill: =nfColor.Surface
+    Children:
+      - cntSentRoot:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            LayoutDirection: =LayoutDirection.Vertical
+            LayoutGap: =0
+            DropShadow: =DropShadow.None
+            LayoutAlignItems: =LayoutAlignItems.Center
+            Width: =Parent.Width
+            Height: =Parent.Height
+            Fill: =nfColor.Surface
+          Children:
+            - cntSentBody:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  LayoutDirection: =LayoutDirection.Vertical
+                  LayoutGap: =nfSpace.Md
+                  DropShadow: =DropShadow.None
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  FillPortions: =1
+                  Width: =Min(Parent.Width, 1040)
+                  Height: =Parent.Height
+                  LayoutMinHeight: =0
+                  LayoutOverflowY: =LayoutOverflow.Scroll
+                  PaddingTop: =nfSpace.Xl
+                  PaddingBottom: =nfSpace.Xl
+                  PaddingLeft: =nfSpace.Xl
+                  PaddingRight: =nfSpace.Xl
+                Children:
+                  - txtSeTitle:
+                      Control: ModernText@1.0.0
+                      Properties:
+                        Text: ="Sent to be checked"
+                        Size: =52
+                        Color: =nfColor.TextStrong
+                        Wrap: =true
+                        AccessibleLabel: ="Sent to be checked"
+                        AutoHeight: =true
+                        AlignInContainer: =AlignInContainer.Stretch
+                        PaddingTop: =0
+                        PaddingBottom: =0
+                        PaddingLeft: =0
+                        PaddingRight: =0
+                        FontWeight: =FontWeight.Bold
+                  - cntSeWhat:
+                      Control: GroupContainer@1.5.0
+                      Variant: AutoLayout
+                      Properties:
+                        LayoutDirection: =LayoutDirection.Vertical
+                        LayoutGap: =nfSpace.Xs
+                        DropShadow: =DropShadow.None
+                        LayoutAlignItems: =LayoutAlignItems.Stretch
+                        FillPortions: =0
+                        LayoutMinHeight: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Height: =192
+                        RadiusTopLeft: =nfRadius.Lg
+                        RadiusTopRight: =nfRadius.Lg
+                        RadiusBottomLeft: =nfRadius.Lg
+                        RadiusBottomRight: =nfRadius.Lg
+                        PaddingTop: =nfSpace.Lg
+                        PaddingBottom: =nfSpace.Lg
+                        PaddingLeft: =nfSpace.Lg
+                        PaddingRight: =nfSpace.Lg
+                        Fill: =nfColor.Canvas
+                      Children:
+                        - txtSeMill:
+                            Control: ModernText@1.0.0
+                            Properties:
+                              Text: =gblL.Material & " from " & gblL.Mill
+                              Size: =36
+                              Color: =nfColor.TextStrong
+                              Wrap: =true
+                              AccessibleLabel: =gblL.Material & " from " & gblL.Mill
+                              AutoHeight: =true
+                              AlignInContainer: =AlignInContainer.Stretch
+                              PaddingTop: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              PaddingRight: =0
+                              FontWeight: =FontWeight.Semibold
+                        - txtSeNo:
+                            Control: ModernText@1.0.0
+                            Properties:
+                              Text: =gblSentNo & " t per tonne, year " & gblYear
+                              Size: =34
+                              Color: =nfColor.TextStrong
+                              Wrap: =true
+                              AccessibleLabel: =gblSentNo & " t per tonne, year " & gblYear
+                              AutoHeight: =true
+                              AlignInContainer: =AlignInContainer.Stretch
+                              PaddingTop: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              PaddingRight: =0
+                  - cntSeRule:
+                      Control: GroupContainer@1.5.0
+                      Variant: AutoLayout
+                      Properties:
+                        LayoutDirection: =LayoutDirection.Vertical
+                        LayoutGap: =nfSpace.Xs
+                        DropShadow: =DropShadow.None
+                        LayoutAlignItems: =LayoutAlignItems.Stretch
+                        FillPortions: =0
+                        LayoutMinHeight: =0
+                        AlignInContainer: =AlignInContainer.Stretch
+                        Height: =192
+                        RadiusTopLeft: =nfRadius.Lg
+                        RadiusTopRight: =nfRadius.Lg
+                        RadiusBottomLeft: =nfRadius.Lg
+                        RadiusBottomRight: =nfRadius.Lg
+                        PaddingTop: =nfSpace.Lg
+                        PaddingBottom: =nfSpace.Lg
+                        PaddingLeft: =nfSpace.Lg
+                        PaddingRight: =nfSpace.Lg
+                        Fill: =nfColor.Canvas
+                      Children:
+                        - txtSeRule:
+                            Control: ModernText@1.0.0
+                            Properties:
+                              Text: ="The cost stays the same until a person accepts the letter."
+                              Size: =36
+                              Color: =nfColor.TextStrong
+                              Wrap: =true
+                              AccessibleLabel: ="The cost stays the same until a person accepts the letter."
+                              AutoHeight: =true
+                              AlignInContainer: =AlignInContainer.Stretch
+                              PaddingTop: =0
+                              PaddingBottom: =0
+                              PaddingLeft: =0
+                              PaddingRight: =0
+                  - btnSeDone:
+                      Control: Classic/Button@2.2.0
+                      Properties:
+                        Text: ="Done"
+                        OnSelect: =Navigate(scrStart, ScreenTransition.None)
+                        Height: =112
+                        Size: =27
+                        Font: =Font.'Segoe UI'
+                        FontWeight: =FontWeight.Semibold
+                        Fill: =nfColor.Canvas
+                        HoverFill: =nfColor.PrimarySoft
+                        PressedFill: =nfColor.PrimarySoft
+                        Color: =nfColor.PrimaryText
+                        HoverColor: =nfColor.PrimaryText
+                        PressedColor: =nfColor.PrimaryText
+                        BorderColor: =nfColor.Primary
+                        HoverBorderColor: =nfColor.Primary
+                        PressedBorderColor: =nfColor.Primary
+                        BorderThickness: =2
+                        BorderStyle: =BorderStyle.Solid
+                        FocusedBorderColor: =nfColor.TextStrong
+                        FocusedBorderThickness: =4
+                        DisabledFill: =nfColor.SurfaceAlt
+                        DisabledColor: =nfColor.TextMuted
+                        DisabledBorderColor: =nfColor.SurfaceAlt
+                        AlignInContainer: =AlignInContainer.Stretch
+                        LayoutMinHeight: =112
+                        LayoutMinWidth: =0
+                        FillPortions: =0
+                        RadiusTopLeft: =nfRadius.Lg
+                        RadiusTopRight: =nfRadius.Lg
+                        RadiusBottomLeft: =nfRadius.Lg
+                        RadiusBottomRight: =nfRadius.Lg
